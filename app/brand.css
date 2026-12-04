@@ -58,3 +58,7 @@ main .contact-first-fold,main .parent-proof{min-height:0}
   .service-system .system-title .kicker {grid-column:1/-1}
   .service-system .system-title p:last-child {margin:0}
 }
+@media(min-width:761px){
+  .home .hero {height:auto}
+  .home .hero .hero-visual {height:auto;max-height:none;min-height:clamp(350px,36vw,560px)}
+}
