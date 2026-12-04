@@ -62,3 +62,14 @@ main .contact-first-fold,main .parent-proof{min-height:0}
   .home .hero {height:auto}
   .home .hero .hero-visual {height:auto;max-height:none;min-height:clamp(350px,36vw,560px)}
 }
+
+.service-manual:has(.dispatch-brief){display:block;width:min(1380px,94%);max-width:none;margin:auto;padding:clamp(16px,2.5vw,36px) 0}
+.service-manual:has(.dispatch-brief)>aside{position:static;display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem 1rem;background:#27352e;color:white;border:0;border-left:5px solid #eab63f;margin:0 0 12px}
+.service-manual>aside p {margin:0}
+.dispatch-brief {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dispatch-brief>section {padding:clamp(16px,2vw,26px);background:#fffdf7;border:1px solid #babdae;border-top:4px solid #ad7e24;min-width:0}
+.dispatch-brief :is(h2,h3){margin:0 0 .6rem}
+.dispatch-brief h2{font-size:clamp(1.4rem,2vw,2rem)}
+.dispatch-brief :is(ul,ol){padding-left:1.3rem}.dispatch-brief li+li{margin-top:.4rem}
+.dispatch-brief .manual-cta {grid-column:1/-1}
+@media(max-width:740px){.dispatch-brief{grid-template-columns:1fr}}

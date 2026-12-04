@@ -23,7 +23,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     <header className="service-detail-hero"><div><p className="kicker">HVAC office support lane</p><h1>{service.name}</h1><p>{service.short} Build the lane around approved source material, visible completion evidence, and a named reviewer.</p><Link id={`cta-services-${service.slug}-bookcall`} className="button primary" href="/contact-us">Discuss this role</Link></div><Image className="service-hero-art" src={service.heroImage} alt={service.heroAlt} width={760} height={480} priority /></header>
     <div className="service-manual">
       <aside><strong>Operating principle</strong><p>Preparation can be delegated. Accountable judgment cannot.</p><p>Every completed item should retain its source, current status, next action, and accountable reviewer.</p></aside>
-      <article className="prose">
+      <div className="dispatch-brief">
         <section><h2>Who this role is for</h2>{service.manual.roleFit.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>
         <section><h2>The problem it addresses</h2>{service.manual.problem.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>
         <section><h2>Scope of work</h2><ul>{service.tasks.map((task) => <li key={task}>{task}</li>)}</ul><p>The exact scope is documented before launch. Work outside that scope is returned or escalated, not guessed.</p></section>
@@ -35,7 +35,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <section><h2>Frequently asked questions</h2>{service.manual.faqs.map((faq) => <div key={faq.q}><h3>{faq.q}</h3><p>{faq.a}</p></div>)}</section>
         <section><h2>Related services</h2><div className="related-services">{related.map((item) => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name}</strong><span>{item.short}</span></Link>)}</div></section>
         <section className="manual-cta"><h2>Start with a controlled handoff</h2><p>Bring one recurring queue and the person who owns its decisions. We will help shape the support lane around your operating reality.</p><Link id={`cta-services-${service.slug}-consultation`} className="button primary" href="/contact-us">Plan a free consultation</Link></section>
-      </article>
+      </div>
     </div>
   </div>;
 }
