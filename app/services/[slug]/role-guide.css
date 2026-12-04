@@ -81,3 +81,5 @@
  .rg-menu{position:static;}
  .rg-end .rg-wrap{align-items:flex-start;flex-direction:column;}
 }
+
+.role-guide #example .rg-panel p { margin-top: 12px; }
