@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'barlow';
+  src: url('/specialist-studio/type/barlow-400.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'barlow';
+  src: url('/specialist-studio/type/barlow-600.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'barlow';
+  src: url('/specialist-studio/type/barlow-700.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'barlow-semi-condensed';
+  src: url('/specialist-studio/type/barlow-semi-condensed-600.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'barlow-semi-condensed';
+  src: url('/specialist-studio/type/barlow-semi-condensed-700.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+:root { --brand-reading:'barlow',Arial,sans-serif; --brand-heading:'barlow-semi-condensed',Arial,sans-serif; }
+body { --body:var(--brand-reading)!important; --display:var(--brand-heading)!important; font-family:var(--brand-reading)!important }
+body :is(p,li,dt,dd,label,a,button,input,select,textarea,summary,figcaption,small,th,td,blockquote) { font-family:var(--brand-reading)!important }
+body :is(h1,h2,h3,h4,h5,h6),body :is(h1,h2,h3,h4,h5,h6) :is(a,span,em,strong) { font-family:var(--brand-heading)!important }
+body :is(h1,h2,h3) {text-wrap:balance}
+body main h1 {letter-spacing:-.02em!important}
+body main :is(.section,.contact-section,.mortgage-section,.service-system) {padding-block:clamp(32px,4.25vw,64px)}
+body main :is(.closing,.mortgage-closing) {padding-block:clamp(42px,5vw,76px);min-height:0}
+body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,3.5vw,54px)}
+
+/* A field dispatch board uses close-set, square job sheets. */
+.home .hero .hero-visual {border-right:5px solid #ebae31}
+.home .services .service-card,.service-system .service-directory>a {border-radius:0;border:1px solid #b9b7a4;border-top:4px solid #d39b2a;box-shadow:none}
+@media(min-width:1000px){
+ .home .services .service-grid,.service-system .service-directory {grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+}
+main .workflow-photo{min-height:clamp(230px,25vw,360px)}
+main .contact-first-fold,main .parent-proof{min-height:0}
+.service-system .service-directory .standard-service-thumb {aspect-ratio:1.8;object-fit:cover}
