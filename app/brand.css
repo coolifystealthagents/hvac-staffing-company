@@ -52,3 +52,9 @@ body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,
 main .workflow-photo{min-height:clamp(230px,25vw,360px)}
 main .contact-first-fold,main .parent-proof{min-height:0}
 .service-system .service-directory .standard-service-thumb {aspect-ratio:1.8;object-fit:cover}
+@media(min-width:850px){
+  body main .service-system {grid-template-columns:minmax(0,1fr);gap:1.6rem}
+  .service-system .system-title {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);align-items:end;gap:.5rem 5vw}
+  .service-system .system-title .kicker {grid-column:1/-1}
+  .service-system .system-title p:last-child {margin:0}
+}
