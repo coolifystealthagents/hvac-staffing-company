@@ -7,7 +7,7 @@
 .workflow-example .example-stages { list-style:none; padding:0; margin:0; display:grid; gap:0; }
 .example-stages strong,.example-stages dt { display:block; font-weight:700; font-size:1.04rem; }
 .example-stages p,.example-stages dd { color:inherit; line-height:1.5; font-size:1rem; margin:6px 0 0; }
-@media(prefers-reduced-motion:no-preference){ a:has(img):hover img {filter:saturate(1.08)} }
+@media(prefers-reduced-motion:no-preference){ main a:has(img):hover img {filter:saturate(1.08)} }
 
 .home .services .service-grid,.service-system .service-directory{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.home .services .service-card,.service-system .service-directory>a{background:#f6f2e7;color:#202c2a;border:1px solid #bfbaa7;border-bottom:5px solid #b87b13;padding:18px}.dispatch-thumb{width:100%;height:auto;aspect-ratio:2.4;object-fit:cover}
  .home .hero{background:#28332f;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:0;min-height:0;padding:0}.home .hero .hero-visual{order:-1;align-self:stretch;min-height:350px;aspect-ratio:auto;margin:0;box-shadow:none;border:0;border-right:8px solid #e7ae39}.home .hero .hero-copy{padding:clamp(26px,4.8vw,86px);align-self:center}.home .hero h1{font:750 clamp(2.6rem,4.8vw,5.4rem)/1.02 system-ui,sans-serif;letter-spacing:-.05em;color:white}.home .hero h1 em{color:#ffd479;font-style:normal}.home .hero :is(.eyebrow,.hero-lead,.quiet-link,.principles){color:#f6f4e5}.home .hero .hero-label{background:#202822;color:white}.home .services .service-card h3{margin-block:12px 6px}
@@ -23,3 +23,9 @@
 
 .selection-guide{width:min(90%,1360px);margin:clamp(32px,5vw,78px) auto;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(18px,3vw,52px);border-top:4px solid #b87710;padding-top:26px}.selection-guide h2{font-size:clamp(1.7rem,3vw,2.9rem);line-height:1.08;letter-spacing:-.035em;margin:0}.selection-guide h3{margin:0 0 8px;font-size:1.15rem}.selection-guide p{line-height:1.6;margin:0}@media(max-width:760px){.selection-guide{grid-template-columns:1fr}}
 .service-system .service-directory>a{display:flex;flex-direction:column;align-items:stretch;gap:14px}.service-system .service-directory .standard-service-thumb{width:100%;height:auto;aspect-ratio:2.4;object-fit:cover}.service-system .service-directory>a>span{margin-top:auto}
+
+
+.service-detail-hero {background:#27332e;color:#f8f4e9;border-bottom:7px solid #cc9735}
+.service-detail-hero :is(h1,.kicker,p) {color:#f8f4e9}
+.service-detail-hero h1 {font:750 clamp(2.35rem,4.5vw,4.8rem)/1.05 system-ui,sans-serif;letter-spacing:-.045em}
+@media(min-width:850px){.service-detail-hero>.service-hero-art{order:-1}}
