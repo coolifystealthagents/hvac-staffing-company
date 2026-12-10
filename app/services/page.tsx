@@ -1,3 +1,4 @@
+import { PublishedServiceDirectory } from "./published-service-catalog";
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -28,5 +29,7 @@ export default function ServicesPage() {
     <section className="service-flow" aria-label="Service workflow"><div><strong>Request enters</strong><span>Use an approved source and required fields.</span></div><i aria-hidden="true" /><div><strong>Support prepares</strong><span>Follow the documented scope and record exceptions.</span></div><i aria-hidden="true" /><div><strong>QA checks</strong><span>Inspect completeness, source, status, and next owner.</span></div><i aria-hidden="true" /><div><strong>Your team decides</strong><span>Keep technical, safety, financial, and policy authority.</span></div></section>
     <section className="boundary-band"><h2>A staffing role is not a transfer of authority.</h2><p>Remote staff can prepare, update, organize, communicate from approved guidance, and surface exceptions. Licensed work, diagnosis, safety, pricing, customer commitments, payments, and policy decisions stay with your authorized team.</p></section>
     <section className="section service-faq"><p className="kicker">Starting well</p><h2>Questions about the service system</h2><details><summary>Do we need to delegate an entire department?</summary><p>No. A narrow, recurring queue is easier to document, review, and improve.</p></details><details><summary>Can support span more than one service?</summary><p>Yes, after the initial workflow is stable and the ownership boundaries remain clear.</p></details><details><summary>Who approves the completed work?</summary><p>Your business names the reviewer and retains authority for every technical, financial, safety, and customer decision.</p></details><details><summary>What should we bring to the first conversation?</summary><p>Bring one recurring queue, the system where it enters, an example of a complete output, and the person who owns exceptions.</p></details><p className="proof-note">Approved first-party StealthAgents client feedback and its source attribution are available on the consultation page. The reviews describe managed staffing support and are not presented as HVAC-specific performance claims.</p><Link className="button primary" href="/contact-us">Discuss your office workflow</Link></section>
+
+      <PublishedServiceDirectory />
   </div>;
 }

@@ -1,0 +1,1154 @@
+{
+  "dispatch-support": {
+    "title": "HVAC Dispatch Notes and Booking Support",
+    "group": "dispatch",
+    "existing": true,
+    "example": "A routing change affects two jobs on the same truck. The dispatcher sees both time windows and decides the revised assignment.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Dispatch artifact",
+        "description": "call intake fields. Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Booking rules and authority limits",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff and escalation path",
+        "description": "Prepare the completed handoff and any unresolved items together. A dispatch intake queue with job references and confirmed arrival windows."
+      }
+    ],
+    "deliverable": "A dispatch intake queue with job references and confirmed arrival windows.",
+    "photo": "/service-catalog/dispatch-support.jpg",
+    "alt": "Finishing the last open item before leaving",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Dispatch Notes and Booking Support?",
+        "answer": "A dispatch intake queue with job references and confirmed arrival windows."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "estimate-follow-up": {
+    "title": "HVAC Estimate Follow-Up Services",
+    "group": "sales",
+    "existing": true,
+    "example": "A customer asks whether an estimate includes duct modifications. The desk checks the approved draft and sends the scope question to the estimator.",
+    "intro": "This workflow starts with the approved contact and service information, territory rules and owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Follow-up cadence and scripts",
+        "description": "Confirm the approved contact and service information, territory rules and owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Quote status tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff to sales or manager",
+        "description": "Prepare the completed handoff and any unresolved items together. An estimate follow-up tracker with version, approved offer and next action."
+      }
+    ],
+    "deliverable": "An estimate follow-up tracker with version, approved offer and next action.",
+    "photo": "/service-catalog/estimate-follow-up.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Estimate Follow-Up Services?",
+        "answer": "An estimate follow-up tracker with version, approved offer and next action."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-after-hours-answering-service": {
+    "title": "24/7 HVAC After-Hours Answering Service",
+    "group": "dispatch",
+    "existing": false,
+    "example": "An overnight no-heat call comes in with no account history. The agent captures the service address and follows the technician routing plan.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "After-hours call handling scope",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Emergency escalation protocol",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Holiday and weekend coverage",
+        "description": "Prepare the completed handoff and any unresolved items together. An after-hours call log, callback schedule and on-call routing guide."
+      }
+    ],
+    "deliverable": "An after-hours call log, callback schedule and on-call routing guide.",
+    "photo": "/service-catalog/hvac-after-hours-answering-service.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for 24/7 HVAC After-Hours Answering Service?",
+        "answer": "An after-hours call log, callback schedule and on-call routing guide."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-appointment-scheduling-service": {
+    "title": "HVAC Installation and Consultation Scheduling",
+    "group": "dispatch",
+    "existing": false,
+    "example": "The approved unit will arrive a day after the tentative installation. The coordinator records the dependency before reconfirming with the customer.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Booking workflow",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Calendar transfer to contractor teams",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Customer time-slot selection process",
+        "description": "Prepare the completed handoff and any unresolved items together. An installation booking checklist with site, equipment and crew dependencies."
+      }
+    ],
+    "deliverable": "An installation booking checklist with site, equipment and crew dependencies.",
+    "photo": "/service-catalog/hvac-appointment-scheduling-service.jpg",
+    "alt": "An anonymous workstation between appointments",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Installation and Consultation Scheduling?",
+        "answer": "An installation booking checklist with site, equipment and crew dependencies."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "maintenance-plan-support": {
+    "title": "HVAC Maintenance Plan Coordination",
+    "group": "service",
+    "existing": true,
+    "example": "A customer renews an agreement just as a routine visit is due. The desk confirms coverage dates before offering a visit.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Past customer outreach calls",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Seasonal offer campaigns",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Tune-up and maintenance plan booking",
+        "description": "Prepare the completed handoff and any unresolved items together. A maintenance agreement calendar, due visits and renewal follow-up log."
+      }
+    ],
+    "deliverable": "A maintenance agreement calendar, due visits and renewal follow-up log.",
+    "photo": "/service-catalog/maintenance-plan-support.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Maintenance Plan Coordination?",
+        "answer": "A maintenance agreement calendar, due visits and renewal follow-up log."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "customer-service": {
+    "title": "HVAC Customer Service and Escalation Support",
+    "group": "service",
+    "existing": true,
+    "example": "A caller reports a repeat issue after a visit. The support desk attaches the job notes before transfer to the service manager.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Inbound call and ticket handling scope (service requests, scheduling, status calls)",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Escalation rules and after-hours handoff to your on-call team",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Quality scorecard and weekly reporting on response times and ticket notes",
+        "description": "Prepare the completed handoff and any unresolved items together. An inbound customer queue and issue escalation log aligned to approved scripts."
+      }
+    ],
+    "deliverable": "An inbound customer queue and issue escalation log aligned to approved scripts.",
+    "photo": "/service-catalog/customer-service.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Customer Service and Escalation Support?",
+        "answer": "An inbound customer queue and issue escalation log aligned to approved scripts."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-lead-response-outbound-calling": {
+    "title": "HVAC Lead Response and Outbound Calling",
+    "group": "sales",
+    "existing": false,
+    "example": "A request arrives twice from a web form and a voicemail. The desk confirms the same property before assigning the callback.",
+    "intro": "This workflow starts with the approved contact and service information, territory rules and owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Lead capture and qualification process",
+        "description": "Confirm the approved contact and service information, territory rules and owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Outbound follow-up cadence",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Lead-to-appointment conversion reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A lead contact register with source, approved response and appointment handoff."
+      }
+    ],
+    "deliverable": "A lead contact register with source, approved response and appointment handoff.",
+    "photo": "/service-catalog/hvac-lead-response-outbound-calling.jpg",
+    "alt": "A check before sending something out",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Lead Response and Outbound Calling?",
+        "answer": "A lead contact register with source, approved response and appointment handoff."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "parts-warranty-admin": {
+    "title": "Equipment, Parts and Supplier Statement Reconciliation",
+    "group": "parts",
+    "existing": true,
+    "example": "An invoice references an order whose equipment was returned. The parts owner receives the return record before approving the adjustment.",
+    "intro": "This workflow starts with the purchase order or warranty reference, model identifier and supplier. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Supplier statement reconciliation",
+        "description": "Confirm the purchase order or warranty reference, model identifier and supplier before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Unapplied credits and returns flagging",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Direct cost coding by HVAC work type",
+        "description": "Prepare the completed handoff and any unresolved items together. A supplier statement reconciliation pack with invoice and equipment references."
+      }
+    ],
+    "deliverable": "A supplier statement reconciliation pack with invoice and equipment references.",
+    "photo": "/service-catalog/parts-warranty-admin.jpg",
+    "alt": "Looking up a reference before making a decision",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for equipment, Parts and Supplier Statement Reconciliation?",
+        "answer": "A supplier statement reconciliation pack with invoice and equipment references."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-warranty-and-callback-cost-tracking": {
+    "title": "Callback and Warranty Cost Tracking",
+    "group": "parts",
+    "existing": false,
+    "example": "A technician returns to a site for an unrelated issue. The assistant separates warranty work from the new charge for manager review.",
+    "intro": "This workflow starts with the purchase order or warranty reference, model identifier and supplier. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Callback cost by technician",
+        "description": "Confirm the purchase order or warranty reference, model identifier and supplier before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Warranty cost by job type",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Financing and card fee cost reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A warranty callback cost register by job, part and review status."
+      }
+    ],
+    "deliverable": "A warranty callback cost register by job, part and review status.",
+    "photo": "/service-catalog/hvac-warranty-and-callback-cost-tracking.jpg",
+    "alt": "Checking a discrepancy against a second source",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for callback and Warranty Cost Tracking?",
+        "answer": "A warranty callback cost register by job, part and review status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-bookkeeping-support": {
+    "title": "HVAC Bookkeeping Support",
+    "group": "finance",
+    "existing": true,
+    "example": "A deposit covers three jobs but the bank memo lists only one job. The bookkeeper gets the customer and job references before posting.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "What HVAC bookkeeping includes",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Monthly close deliverables (P&L, balance sheet, CPA review)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Who it fits",
+        "description": "HVAC companies and owner-operators. Prepare the completed handoff and any unresolved items together. A bookkeeping worklist with invoice sources and a reviewed exceptions summary."
+      }
+    ],
+    "deliverable": "A bookkeeping worklist with invoice sources and a reviewed exceptions summary.",
+    "photo": "/service-catalog/hvac-bookkeeping-support.jpg",
+    "alt": "A brief question between two colleagues",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Bookkeeping Support?",
+        "answer": "A bookkeeping worklist with invoice sources and a reviewed exceptions summary."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "maintenance-agreement-accounting": {
+    "title": "HVAC Maintenance Agreement Accounting Support",
+    "group": "finance",
+    "existing": false,
+    "example": "A customer prepays an agreement just before the accounting cutoff. The desk captures dates and leaves revenue treatment to accounting.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Prepaid agreement revenue recognition",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Tracking visits due, completed and cost per visit",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Deferred revenue balance reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A maintenance agreement schedule with earned-period tracking and controller review."
+      }
+    ],
+    "deliverable": "A maintenance agreement schedule with earned-period tracking and controller review.",
+    "photo": "/service-catalog/maintenance-agreement-accounting.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Maintenance Agreement Accounting Support?",
+        "answer": "A maintenance agreement schedule with earned-period tracking and controller review."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-seasonal-overflow-support": {
+    "title": "HVAC Seasonal Overflow Call Support",
+    "group": "service",
+    "existing": false,
+    "example": "A heat wave changes lead volume and call urgency. The coverage lead adjusts staffing and the desk keeps every callback assigned.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Peak-season coverage scoping",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Urgency sorting rules",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Peak-call review of note completeness",
+        "description": "Prepare the completed handoff and any unresolved items together. A busy-season queue plan with approved scripts, triage and callback ownership."
+      }
+    ],
+    "deliverable": "A busy-season queue plan with approved scripts, triage and callback ownership.",
+    "photo": "/service-catalog/hvac-seasonal-overflow-support.jpg",
+    "alt": "Preparing an item for handoff",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Seasonal Overflow Call Support?",
+        "answer": "A busy-season queue plan with approved scripts, triage and callback ownership."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-install-scheduling-coordinator-virtual-assistant": {
+    "title": "Virtual Install Scheduling Coordinator for HVAC Companies",
+    "group": "dispatch",
+    "existing": false,
+    "example": "A permit is still pending although a crew slot was reserved. The coordinator flags the dependency for dispatch before sending confirmation.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scheduling scope (install calendar management, crew and equipment coordination, customer confirmations)",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Pre-install checklist process (permit, equipment, and site-readiness confirmation steps)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Communication and reporting (customer confirmation log, schedule change alerts, weekly status summary)",
+        "description": "Prepare the completed handoff and any unresolved items together. An installation readiness tracker with permits, delivery and arrival confirmations."
+      }
+    ],
+    "deliverable": "An installation readiness tracker with permits, delivery and arrival confirmations.",
+    "photo": "/service-catalog/hvac-install-scheduling-coordinator-virtual-assistant.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for virtual Install Scheduling Coordinator for HVAC Companies?",
+        "answer": "An installation readiness tracker with permits, delivery and arrival confirmations."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-service-escalation-support": {
+    "title": "Remote HVAC Service Escalation Support",
+    "group": "dispatch",
+    "existing": false,
+    "example": "A cooling issue returns after a weekend visit. The desk records symptoms and job history and routes the case for technical review.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Escalation Intake and Triage Rules",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Customer and Technician Handoff Workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Follow-Up Tracking and Resolution Notes",
+        "description": "Prepare the completed handoff and any unresolved items together. A remote escalation ticket and handoff matrix for service technicians."
+      }
+    ],
+    "deliverable": "A remote escalation ticket and handoff matrix for service technicians.",
+    "photo": "/service-catalog/hvac-remote-service-escalation-support.jpg",
+    "alt": "Receiving the first work item of a shift",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote HVAC Service Escalation Support?",
+        "answer": "A remote escalation ticket and handoff matrix for service technicians."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-customer-onboarding-virtual-assistant": {
+    "title": "HVAC Customer Onboarding Support: Welcome Outreach and System Setup",
+    "group": "service",
+    "existing": false,
+    "example": "The billing contact differs from the person who can grant site access. The agent captures both and verifies consent for the agreed communications.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Welcome Outreach and Call Scripts",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "New Customer Record and System Setup",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Onboarding Checklist and Follow-Up Log",
+        "description": "Prepare the completed handoff and any unresolved items together. A new-customer welcome checklist and service account setup record."
+      }
+    ],
+    "deliverable": "A new-customer welcome checklist and service account setup record.",
+    "photo": "/service-catalog/hvac-customer-onboarding-virtual-assistant.jpg",
+    "alt": "An informal walk-through in the working space",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Customer Onboarding Support: Welcome Outreach and System Setup?",
+        "answer": "A new-customer welcome checklist and service account setup record."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-office-administrator": {
+    "title": "HVAC Office Administration and Parts Tracking",
+    "group": "parts",
+    "existing": false,
+    "example": "A shipment contains only one of two required components. The coordinator updates the technician and asks purchasing to confirm fulfillment.",
+    "intro": "This workflow starts with the purchase order or warranty reference, model identifier and supplier. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Customer record maintenance",
+        "description": "Confirm the purchase order or warranty reference, model identifier and supplier before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Parts and order tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. An office task board and parts tracker with purchasing and dispatch owners."
+      }
+    ],
+    "deliverable": "An office task board and parts tracker with purchasing and dispatch owners.",
+    "photo": "/service-catalog/hvac-office-administrator.jpg",
+    "alt": "A detail of the actual tools in use",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Office Administration and Parts Tracking?",
+        "answer": "An office task board and parts tracker with purchasing and dispatch owners."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-appointment-confirmations": {
+    "title": "HVAC Appointment Confirmation and Customer Updates",
+    "group": "dispatch",
+    "existing": false,
+    "example": "The planned visit moves because a technician is delayed. The desk confirms the new window and preserves the customer's updated access instructions.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Confirmation scripts and timing",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Customer update workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reschedule and escalation handling",
+        "description": "Prepare the completed handoff and any unresolved items together. A confirmation and rescheduling log with customer contact notes."
+      }
+    ],
+    "deliverable": "A confirmation and rescheduling log with customer contact notes.",
+    "photo": "/service-catalog/hvac-appointment-confirmations.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Appointment Confirmation and Customer Updates?",
+        "answer": "A confirmation and rescheduling log with customer contact notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-warranty-claims-processing-service": {
+    "title": "Remote HVAC Warranty Claims Processing Service",
+    "group": "parts",
+    "existing": false,
+    "example": "The warranty form shows an older equipment serial. The desk requests a photo of the plate and sends the correction to the authorized reviewer.",
+    "intro": "This workflow starts with the purchase order or warranty reference, model identifier and supplier. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Warranty Claim Preparation and Submission",
+        "description": "Confirm the purchase order or warranty reference, model identifier and supplier before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Manufacturer Follow-Up and Approval Tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Claim Status and Reimbursement Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A claim pack with serial number, prior service record and evidence status."
+      }
+    ],
+    "deliverable": "A claim pack with serial number, prior service record and evidence status.",
+    "photo": "/service-catalog/hvac-remote-warranty-claims-processing-service.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote HVAC Warranty Claims Processing Service?",
+        "answer": "A claim pack with serial number, prior service record and evidence status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-outsourced-parts-procurement-desk": {
+    "title": "Outsourced HVAC Parts Procurement and Expediting Desk",
+    "group": "parts",
+    "existing": false,
+    "example": "A vendor proposes a substitute part with a different lead time. Purchasing sees both options and the technician confirms technical suitability.",
+    "intro": "This workflow starts with the purchase order or warranty reference, model identifier and supplier. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Equipment and mechanical supply sourcing",
+        "description": "Confirm the purchase order or warranty reference, model identifier and supplier before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Order expediting and delivery tracking",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Vendor quote comparison and purchase order follow-up",
+        "description": "Prepare the completed handoff and any unresolved items together. A procurement queue with approved quotes, supplier confirmations and delivery dates."
+      }
+    ],
+    "deliverable": "A procurement queue with approved quotes, supplier confirmations and delivery dates.",
+    "photo": "/service-catalog/hvac-outsourced-parts-procurement-desk.jpg",
+    "alt": "One person reviewing a routine correction",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HVAC Parts Procurement and Expediting Desk?",
+        "answer": "A procurement queue with approved quotes, supplier confirmations and delivery dates."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-billing-and-collections": {
+    "title": "Remote HVAC Billing and Collections Support",
+    "group": "finance",
+    "existing": false,
+    "example": "A customer shows a confirmation that has not posted to the job. The desk creates an exception so collections reminders can be reviewed first.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Invoicing and Payment Processing Workflow",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Accounts Receivable Follow-Up and Collections Cadence",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Aging Reporting and Escalation Handoffs",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing and follow-up queue with invoices, payments and owner escalations."
+      }
+    ],
+    "deliverable": "A billing and follow-up queue with invoices, payments and owner escalations.",
+    "photo": "/service-catalog/hvac-remote-billing-and-collections.jpg",
+    "alt": "A practical bottleneck being resolved",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote HVAC Billing and Collections Support?",
+        "answer": "A billing and follow-up queue with invoices, payments and owner escalations."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-service-report-generation-virtual-assistant": {
+    "title": "HVAC Service Report Preparation Support for Contractors",
+    "group": "service",
+    "existing": false,
+    "example": "The technician log mentions an unresolved item that does not appear in the completion note. The desk asks for clarification before preparing the report.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "What the report packet includes (work summary, photos, customer-ready formatting)",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "How tech notes and job photos are handed off and turned into reports",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Approval, review, and turnaround process before reports reach customers",
+        "description": "Prepare the completed handoff and any unresolved items together. A service report draft pack indexed by technician, job and supporting evidence."
+      }
+    ],
+    "deliverable": "A service report draft pack indexed by technician, job and supporting evidence.",
+    "photo": "/service-catalog/hvac-service-report-generation-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Service Report Preparation Support for Contractors?",
+        "answer": "A service report draft pack indexed by technician, job and supporting evidence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "servicetitan-quickbooks-integration": {
+    "title": "Field Software to QuickBooks Reconciliation",
+    "group": "finance",
+    "existing": false,
+    "example": "A quote change produced a duplicate estimate in the accounting feed. The desk captures both record IDs for accounting review.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Job, payment and payout matching",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Payout deposit reconciliation",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Integration account mapping fixes",
+        "description": "Prepare the completed handoff and any unresolved items together. A field-to-ledger reconciliation with sync exceptions and linked job IDs."
+      }
+    ],
+    "deliverable": "A field-to-ledger reconciliation with sync exceptions and linked job IDs.",
+    "photo": "/service-catalog/servicetitan-quickbooks-integration.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for field Software to QuickBooks Reconciliation?",
+        "answer": "A field-to-ledger reconciliation with sync exceptions and linked job IDs."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-hvac-billing-dispute-resolution": {
+    "title": "Outsourced HVAC Billing Dispute & Customer Service Support",
+    "group": "finance",
+    "existing": false,
+    "example": "A customer contests a trip charge because of a cancelled appointment. The desk attaches the cancellation record for the billing manager.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Scope of dispute handling (invoice questions, warranty/parts charge disputes, escalation rules)",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Case documentation workflow (invoice references, customer communications, resolution notes)",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Reporting and handoff to your office manager (case log cadence, open vs. resolved status)",
+        "description": "Prepare the completed handoff and any unresolved items together. A billing dispute timeline showing approved scope, invoice and correspondence."
+      }
+    ],
+    "deliverable": "A billing dispute timeline showing approved scope, invoice and correspondence.",
+    "photo": "/service-catalog/outsourced-hvac-billing-dispute-resolution.jpg",
+    "alt": "Sorting completed and outstanding work",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HVAC Billing Dispute & Customer Service Support?",
+        "answer": "A billing dispute timeline showing approved scope, invoice and correspondence."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-outsourced-lead-qualification-desk": {
+    "title": "Outsourced HVAC Lead Qualification Desk",
+    "group": "sales",
+    "existing": false,
+    "example": "A caller asks for commercial work outside the team's published zone. The desk follows the approved referral rules and records the result.",
+    "intro": "This workflow starts with the approved contact and service information, territory rules and owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Lead Intake and Qualification Criteria",
+        "description": "Confirm the approved contact and service information, territory rules and owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Lead Scoring and Prioritization",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Qualified Lead Lists and Scoring Reports",
+        "description": "Prepare the completed handoff and any unresolved items together. An intake and qualification register with territory and service type flags."
+      }
+    ],
+    "deliverable": "An intake and qualification register with territory and service type flags.",
+    "photo": "/service-catalog/hvac-outsourced-lead-qualification-desk.jpg",
+    "alt": "Preparing the next day’s materials",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HVAC Lead Qualification Desk?",
+        "answer": "An intake and qualification register with territory and service type flags."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-missed-call-callbacks": {
+    "title": "HVAC Missed-Call Recovery and Callback Service",
+    "group": "service",
+    "existing": false,
+    "example": "Two callbacks are logged against the same number. The team checks the queue before making another contact and preserves the original voicemail.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Callback workflow and scripts",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Missed-call recovery reporting",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Weekly outcome review",
+        "description": "Prepare the completed handoff and any unresolved items together. A missed-call log with callback attempts, customer need and next owner."
+      }
+    ],
+    "deliverable": "A missed-call log with callback attempts, customer need and next owner.",
+    "photo": "/service-catalog/hvac-missed-call-callbacks.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Missed-Call Recovery and Callback Service?",
+        "answer": "A missed-call log with callback attempts, customer need and next owner."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-office-it-support-coordination": {
+    "title": "Remote HVAC Office Request Tracking and Support Coordination",
+    "group": "service",
+    "existing": false,
+    "example": "A dispatcher cannot open a route tool during peak hours. The office system owner gets the error and priority without exposing passwords.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Intake and Tracking of Unresolved Office Requests",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Coordination Between Technicians, Dispatchers and Office Staff",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Status Updates and Escalation Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. An office IT request tracker with symptom, approved access and escalation notes."
+      }
+    ],
+    "deliverable": "An office IT request tracker with symptom, approved access and escalation notes.",
+    "photo": "/service-catalog/hvac-remote-office-it-support-coordination.jpg",
+    "alt": "A check before sending something out",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote HVAC Office Request Tracking and Support Coordination?",
+        "answer": "An office IT request tracker with symptom, approved access and escalation notes."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-marketing-support": {
+    "title": "Remote Marketing Campaign Support for HVAC Contractors",
+    "group": "sales",
+    "existing": false,
+    "example": "A seasonal promotion expires while ads and scripts are still queued. The desk confirms the end date and flags the affected materials before publishing.",
+    "intro": "This workflow starts with the approved contact and service information, territory rules and owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Campaign Coordination & Scheduling",
+        "description": "Remote staff coordinate seasonal promotions, ad campaign timelines, and lead-flow handoffs to your dispatch and estimate teams. Confirm the approved contact and service information, territory rules and owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Lead & Call Tracking Administration",
+        "description": "Log inbound leads by source, tag booked vs. unbooked calls, and assemble weekly campaign activity summaries for owner review. Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Content & Listing Upkeep",
+        "description": "Update promotion pages, business listings, review-response drafts, and maintenance-plan offers on your approved schedule. Prepare the completed handoff and any unresolved items together. A campaign brief, approved creative list and response handoff record."
+      }
+    ],
+    "deliverable": "A campaign brief, approved creative list and response handoff record.",
+    "photo": "/service-catalog/hvac-remote-marketing-support.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for remote Marketing Campaign Support for HVAC Contractors?",
+        "answer": "A campaign brief, approved creative list and response handoff record."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-remote-payroll-processing": {
+    "title": "HVAC Payroll Preparation Support",
+    "group": "finance",
+    "existing": false,
+    "example": "A service call ends after the reported shift. The timesheet discrepancy goes to the manager before payroll is recorded.",
+    "intro": "This workflow starts with the dated statement, invoice or payment record and designated finance reviewer. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Payroll Tasks Covered",
+        "description": "Confirm the dated statement, invoice or payment record and designated finance reviewer before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Timekeeping and Approval Workflow",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Accuracy, Confidentiality and Reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A payroll preparation file linking technician time, adjustments and approvals."
+      }
+    ],
+    "deliverable": "A payroll preparation file linking technician time, adjustments and approvals.",
+    "photo": "/service-catalog/hvac-remote-payroll-processing.jpg",
+    "alt": "A colleague explaining one small detail",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Payroll Preparation Support?",
+        "answer": "A payroll preparation file linking technician time, adjustments and approvals."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-appointment-reminder-calls": {
+    "title": "HVAC Appointment Reminder Calls",
+    "group": "dispatch",
+    "existing": false,
+    "example": "A customer says nobody can admit the technician during the original window. The agent logs the constraint and offers only confirmed options.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Reminder call schedule",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Confirmation and reschedule handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "No-show reduction reporting",
+        "description": "Prepare the completed handoff and any unresolved items together. A reminder call schedule with confirmation outcomes and rescheduling requests."
+      }
+    ],
+    "deliverable": "A reminder call schedule with confirmation outcomes and rescheduling requests.",
+    "photo": "/service-catalog/hvac-appointment-reminder-calls.jpg",
+    "alt": "A quiet moment immediately after the task",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for hVAC Appointment Reminder Calls?",
+        "answer": "A reminder call schedule with confirmation outcomes and rescheduling requests."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-emergency-dispatch-answering": {
+    "title": "Direct Dispatch to On-Call HVAC Technicians",
+    "group": "dispatch",
+    "existing": false,
+    "example": "An urgent call arrives during a shift change. The assigned on-call lead confirms receipt and routes technical or safety decisions according to policy.",
+    "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Emergency call triage criteria",
+        "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "On-call technician notification process",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Routine call resolution and escalation rules",
+        "description": "Prepare the completed handoff and any unresolved items together. An after-hours escalation register with technician acceptance and callback status."
+      }
+    ],
+    "deliverable": "An after-hours escalation register with technician acceptance and callback status.",
+    "photo": "/service-catalog/hvac-emergency-dispatch-answering.jpg",
+    "alt": "The person responsible taking a call",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for direct Dispatch to On-Call HVAC Technicians?",
+        "answer": "An after-hours escalation register with technician acceptance and callback status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "outsourced-hvac-maintenance-scheduling-service": {
+    "title": "Outsourced HVAC Maintenance Scheduling and Tune-Up Outreach",
+    "group": "service",
+    "existing": false,
+    "example": "A plan holder reports a repair concern while booking a tune-up. The desk separates the two requests and assigns the correct review owner.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Seasonal tune-up scheduling workflow and customer outreach steps",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Outreach log and booked-visit tracking you receive",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Handoff to your dispatch team and coverage of rescheduling and confirmations",
+        "description": "Prepare the completed handoff and any unresolved items together. A maintenance outreach and visit schedule with eligibility and completion status."
+      }
+    ],
+    "deliverable": "A maintenance outreach and visit schedule with eligibility and completion status.",
+    "photo": "/service-catalog/outsourced-hvac-maintenance-scheduling-service.jpg",
+    "alt": "Following up on one missing piece",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for outsourced HVAC Maintenance Scheduling and Tune-Up Outreach?",
+        "answer": "A maintenance outreach and visit schedule with eligibility and completion status."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  },
+  "hvac-seasonal-overflow-call-coverage": {
+    "title": "Seasonal Peak Call Center Coverage for HVAC",
+    "group": "service",
+    "existing": false,
+    "example": "The main line is busy while a customer needs to move a booked appointment. The overflow desk records the request and transfers it to the booking owner.",
+    "intro": "This workflow starts with the original request, applicable playbook and assigned service owner. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
+    "workflow": [
+      {
+        "title": "Seasonal volume surge planning",
+        "description": "Confirm the original request, applicable playbook and assigned service owner before starting. Record gaps in the worklist with a named reviewer."
+      },
+      {
+        "title": "Booking and routine question handling",
+        "description": "Use the agreed source system and record the reference behind each update. Keep conflicting records open for review and retain the earlier version."
+      },
+      {
+        "title": "Coverage scaling and staffing model",
+        "description": "Prepare the completed handoff and any unresolved items together. A peak-hour overflow coverage plan with call outcomes and unresolved items."
+      }
+    ],
+    "deliverable": "A peak-hour overflow coverage plan with call outcomes and unresolved items.",
+    "photo": "/service-catalog/hvac-seasonal-overflow-call-coverage.jpg",
+    "alt": "A field note or paper worklist being updated",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
+    "questions": [
+      {
+        "question": "What does the handoff include for seasonal Peak Call Center Coverage for HVAC?",
+        "answer": "A peak-hour overflow coverage plan with call outcomes and unresolved items."
+      },
+      {
+        "question": "Which inputs should we prepare first?",
+        "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      }
+    ]
+  }
+}

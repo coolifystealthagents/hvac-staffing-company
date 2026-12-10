@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedSlugs, serviceBriefs } from "../published-service-data";
 import { handoffExamples } from "./handoff-examples";
 import './role-guide.css';
 import type { Metadata } from 'next';
@@ -7,9 +9,9 @@ import { notFound } from 'next/navigation';
 import { site } from '@/lib/site';
 import { serviceBySlug } from '@/lib/content';
 
-export function generateStaticParams() { return site.services.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...site.services.map(({ slug }) => ({ slug })), ...publishedSlugs.map((slug) => ({ slug }))]; }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params; const service = serviceBySlug(slug);
+  const { slug } = await params; const mapped = serviceBriefs[slug]; if (mapped) return {title:mapped.title, description:mapped.deliverable, alternates:{canonical:`https://hvacstaffingcompany.com/services/${slug}`}, openGraph:{title:mapped.title, description:mapped.deliverable, images:[{url:`https://hvacstaffingcompany.com${mapped.photo}`,alt:mapped.alt}]}}; const service = serviceBySlug(slug);
   return service ? {
     title: service.name,
     description: service.short,
@@ -19,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
-  const { slug } = await params; const service = serviceBySlug(slug); if (!service) notFound();
+  const { slug } = await params; const brief = serviceBriefs[slug]; if (brief && !brief.existing) return <NewPublishedService service={brief} />; const service = serviceBySlug(slug); if (!service) notFound();
   const related = site.services.filter((item) => item.slug !== service.slug).slice(0, 3);
 
   const example = handoffExamples[service.slug];
@@ -33,7 +35,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <div className="rg-actions"><Link id={`cta-services-${service.slug}-bookcall`} className="rg-action" href="/contact-us">Discuss your service desk ↗</Link><Link className="rg-text-link" href="/services">Compare services</Link></div>
         </div>
         <figure className="rg-preview">
-          <div className="rg-photo"><Image src={service.heroImage} alt={service.heroAlt} fill priority sizes="(max-width: 800px) 100vw, 46vw" /></div>
+          <div className="rg-photo">{brief ? <Image src={brief.photo} alt={brief.alt} fill priority sizes="(max-width: 800px) 100vw, 46vw" /> : <Image src={service.heroImage} alt={service.heroAlt} fill priority sizes="(max-width: 800px) 100vw, 46vw" />}</div>
           <figcaption><small>At the dispatch desk</small><strong>{service.manual.startingScenarios[0]}</strong></figcaption>
         </figure>
       </header>
@@ -93,5 +95,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className="rg-head"><p className="rg-cap">Related services</p><h2>Adjacent services</h2></div><div className="rg-related">{related.map(item => <Link key={item.slug} href={`/services/${item.slug}`}><strong>{item.name} ↗</strong><span>{item.short}</span></Link>)}</div>
     </section>
 <section className="rg-end"><div className="rg-wrap"><h2>Start with a controlled handoff</h2><Link className="rg-action" id={`cta-services-${service.slug}-consultation`} href="/contact-us">Plan a free consultation ↗</Link></div></section>
+
+      <MappedServiceBrief slug={slug} />
   </div>;
 }

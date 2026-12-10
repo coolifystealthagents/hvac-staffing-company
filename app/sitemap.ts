@@ -1,3 +1,4 @@
+import { publishedSlugs } from "./services/published-service-data";
 import type { MetadataRoute } from 'next';
 import { site } from '@/lib/site';
 import { blogPosts, researchPosts } from '@/lib/content';
@@ -23,6 +24,7 @@ const updatedServiceSlugs = new Set(['installation-coordination', 'service-agree
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = `https://${site.domain}`;
   return [
+    ...publishedSlugs.map((slug) => ({ url: `${base}/services/${slug}` })),
     ...staticRoutes.map(({ path, lastModified }) => ({ url: `${base}${path}`, lastModified: updated(lastModified) })),
     ...site.services.map((service) => ({
       url: `${base}/services/${service.slug}`,
