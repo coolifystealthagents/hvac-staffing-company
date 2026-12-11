@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/hvac-after-hours-answering-service",
+        "title": "24/7 HVAC After-Hours Answering Service",
+        "image": "/service-catalog/hvac-after-hours-answering-service.jpg"
+      },
+      {
+        "path": "/services/customer-service",
+        "title": "Customer service support",
+        "image": "/service-catalog/customer-service.jpg"
+      },
+      {
+        "path": "/services/hvac-emergency-dispatch-answering",
+        "title": "Direct Dispatch to On-Call HVAC Technicians",
+        "image": "/service-catalog/hvac-emergency-dispatch-answering.jpg"
+      },
+      {
+        "path": "/services/hvac-appointment-confirmations",
+        "title": "HVAC Appointment Confirmation and Customer Updates",
+        "image": "/service-catalog/hvac-appointment-confirmations.jpg"
+      },
+      {
+        "path": "/services/hvac-customer-onboarding-virtual-assistant",
+        "title": "HVAC Customer Onboarding Support: Welcome Outreach and System Setup",
+        "image": "/service-catalog/hvac-customer-onboarding-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/hvac-missed-call-callbacks",
+        "title": "HVAC Missed-Call Recovery and Callback Service",
+        "image": "/service-catalog/hvac-missed-call-callbacks.jpg"
+      },
+      {
+        "path": "/services/hvac-seasonal-overflow-support",
+        "title": "HVAC Seasonal Overflow Call Support",
+        "image": "/service-catalog/hvac-seasonal-overflow-support.jpg"
+      },
+      {
+        "path": "/services/outsourced-hvac-maintenance-scheduling-service",
+        "title": "Outsourced HVAC Maintenance Scheduling and Tune-Up Outreach",
+        "image": "/service-catalog/outsourced-hvac-maintenance-scheduling-service.jpg"
+      },
+      {
+        "path": "/services/hvac-seasonal-overflow-call-coverage",
+        "title": "Seasonal Peak Call Center Coverage for HVAC",
+        "image": "/service-catalog/hvac-seasonal-overflow-call-coverage.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/dispatch-support",
+        "title": "Dispatch support",
+        "image": "/service-catalog/dispatch-support.jpg"
+      },
+      {
+        "path": "/services/estimate-follow-up",
+        "title": "Estimate follow up",
+        "image": "/service-catalog/estimate-follow-up.jpg"
+      },
+      {
+        "path": "/services/hvac-appointment-reminder-calls",
+        "title": "HVAC Appointment Reminder Calls",
+        "image": "/service-catalog/hvac-appointment-reminder-calls.jpg"
+      },
+      {
+        "path": "/services/hvac-appointment-scheduling-service",
+        "title": "HVAC Installation and Consultation Scheduling",
+        "image": "/service-catalog/hvac-appointment-scheduling-service.jpg"
+      },
+      {
+        "path": "/services/installation-coordination",
+        "title": "Installation scheduling support",
+        "image": "/optimization/installation-coordination.webp"
+      },
+      {
+        "path": "/services/hvac-install-scheduling-coordinator-virtual-assistant",
+        "title": "Virtual Install Scheduling Coordinator for HVAC Companies",
+        "image": "/service-catalog/hvac-install-scheduling-coordinator-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/servicetitan-quickbooks-integration",
+        "title": "Field Software to QuickBooks Reconciliation",
+        "image": "/service-catalog/servicetitan-quickbooks-integration.jpg"
+      },
+      {
+        "path": "/services/hvac-bookkeeping-support",
+        "title": "HVAC bookkeeping support",
+        "image": "/service-catalog/hvac-bookkeeping-support.jpg"
+      },
+      {
+        "path": "/services/maintenance-agreement-accounting",
+        "title": "HVAC Maintenance Agreement Accounting Support",
+        "image": "/service-catalog/maintenance-agreement-accounting.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-payroll-processing",
+        "title": "HVAC Payroll Preparation Support",
+        "image": "/service-catalog/hvac-remote-payroll-processing.jpg"
+      },
+      {
+        "path": "/services/outsourced-hvac-billing-dispute-resolution",
+        "title": "Outsourced HVAC Billing Dispute & Customer Service Support",
+        "image": "/service-catalog/outsourced-hvac-billing-dispute-resolution.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-billing-and-collections",
+        "title": "Remote HVAC Billing and Collections Support",
+        "image": "/service-catalog/hvac-remote-billing-and-collections.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/hvac-lead-response-outbound-calling",
+        "title": "HVAC Lead Response and Outbound Calling",
+        "image": "/service-catalog/hvac-lead-response-outbound-calling.jpg"
+      },
+      {
+        "path": "/services/hvac-outsourced-lead-qualification-desk",
+        "title": "Outsourced HVAC Lead Qualification Desk",
+        "image": "/service-catalog/hvac-outsourced-lead-qualification-desk.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-marketing-support",
+        "title": "Remote Marketing Campaign Support for HVAC Contractors",
+        "image": "/service-photography/hvac-remote-marketing-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/hvac-warranty-and-callback-cost-tracking",
+        "title": "Callback and Warranty Cost Tracking",
+        "image": "/service-catalog/hvac-warranty-and-callback-cost-tracking.jpg"
+      },
+      {
+        "path": "/services/hvac-office-administrator",
+        "title": "HVAC Office Administration and Parts Tracking",
+        "image": "/service-catalog/hvac-office-administrator.jpg"
+      },
+      {
+        "path": "/services/hvac-service-report-generation-virtual-assistant",
+        "title": "HVAC Service Report Preparation Support for Contractors",
+        "image": "/service-catalog/hvac-service-report-generation-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-office-it-support-coordination",
+        "title": "Remote HVAC Office Request Tracking and Support Coordination",
+        "image": "/service-catalog/hvac-remote-office-it-support-coordination.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/maintenance-plan-support",
+        "title": "Maintenance plan support",
+        "image": "/service-catalog/maintenance-plan-support.jpg"
+      },
+      {
+        "path": "/services/hvac-outsourced-parts-procurement-desk",
+        "title": "Outsourced HVAC Parts Procurement and Expediting Desk",
+        "image": "/service-catalog/hvac-outsourced-parts-procurement-desk.jpg"
+      },
+      {
+        "path": "/services/parts-warranty-admin",
+        "title": "Parts and warranty administration",
+        "image": "/service-catalog/parts-warranty-admin.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-service-escalation-support",
+        "title": "Remote HVAC Service Escalation Support",
+        "image": "/service-catalog/hvac-remote-service-escalation-support.jpg"
+      },
+      {
+        "path": "/services/hvac-remote-warranty-claims-processing-service",
+        "title": "Remote HVAC Warranty Claims Processing Service",
+        "image": "/service-catalog/hvac-remote-warranty-claims-processing-service.jpg"
+      },
+      {
+        "path": "/services/service-agreement-administration",
+        "title": "Service agreement administration",
+        "image": "/optimization/service-agreement-administration.webp"
+      }
+    ]
+  }
+]
