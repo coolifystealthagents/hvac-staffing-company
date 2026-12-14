@@ -4,7 +4,34 @@
     "setup": "Start with the signed job record, equipment availability, crew schedule, and site instructions. Reconcile arrival, equipment delivery, and customer access before handing the job to installation.",
     "review": "The review packet contains an install readiness checklist and assigned blockers. An assigned crew can see confirmed dependencies and remaining issues before departure.",
     "question": "When should an open item go back for review?",
-    "answer": "For a missing item or dependency that prevents crew readiness, keep the item open. Send the original records and the decision needed to the installation manager, then record the resolution in the handoff."
+    "answer": "For a missing item or dependency that prevents crew readiness, keep the item open. Send the original records and the decision needed to the installation manager, then record the resolution in the handoff.",
+    "detail": {
+      "steps": [
+        {
+          "title": "Establish the installation readiness record",
+          "description": "Use the signed scope, work order, property address, equipment references, and dispatch calendar to prepare one job record. Confirm which crew, materials, delivery window, and access instructions are already approved. Identify who can confirm any permit, inspection, or special-site requirement recorded on the job."
+        },
+        {
+          "title": "Confirm the customer window after dependencies are visible",
+          "description": "Compare the crew assignment with equipment delivery and any scheduled access or inspection. If a dependency remains uncertain, keep the window provisional in the office schedule and send dispatch the exact blocker. Record the approved appointment, arrival instructions, and customer contact in the same job record once dispatch confirms."
+        },
+        {
+          "title": "Give the crew and office a common closeout record",
+          "description": "At handoff, attach the current scope, verified materials, site contact, and unresolved exceptions. Track documents the office expects after the visit, such as the crew's completion notes or an equipment reference. Route warranty, technical, price, or safety decisions through the designated manager."
+        }
+      ],
+      "example": "The day before a scheduled install, a supplier confirms delivery of the main unit but shows a required accessory on backorder. The coordinator logs both supplier references, flags the job as awaiting a material decision, and asks the installation manager whether a new date is needed. Dispatch confirms the revised window before the customer is contacted. The prior appointment remains in the job history.",
+      "questions": [
+        {
+          "question": "What should the installation crew receive before departure?",
+          "answer": "The confirmed location and time window, current work order, customer and site access contacts, materials status, and the dispatch owner for changes. The crew can see which records still need attention before arriving."
+        },
+        {
+          "question": "How is a provisional date handled?",
+          "answer": "Record the reason it is provisional and the person who can confirm it. Update the customer and crew only after the applicable dependency and approved schedule are resolved."
+        }
+      ]
+    }
   },
   "service-agreement-administration": {
     "heading": "Track agreement versions and service commitments",
