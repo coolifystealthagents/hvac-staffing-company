@@ -17,12 +17,16 @@
       {
         "title": "Handoff and escalation path",
         "description": "Prepare the completed handoff and any unresolved items together. A dispatch intake queue with job references and confirmed arrival windows."
+      },
+      {
+        "title": "Give dispatch an actionable job handoff",
+        "description": "Start with work-order number, service address, technician availability, and current route. Confirm status and arrival instructions before alerting dispatch to a scheduling change."
       }
     ],
     "deliverable": "A dispatch intake queue with job references and confirmed arrival windows.",
     "photo": "/service-catalog/dispatch-support.jpg",
     "alt": "Finishing the last open item before leaving",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a dispatch queue with current assignments and open conflicts. The record names the job, location, next action, and owner of each change.",
     "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -32,6 +36,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a route or job mismatch that affects another appointment, keep the item open. Send the original records and the decision needed to the dispatcher, then record the resolution in the handoff."
       }
     ]
   },
@@ -53,12 +61,16 @@
       {
         "title": "Handoff to sales or manager",
         "description": "Prepare the completed handoff and any unresolved items together. An estimate follow-up tracker with version, approved offer and next action."
+      },
+      {
+        "title": "Contact customers with the approved estimate version",
+        "description": "Start with issued estimates, customer contact preferences, and follow-up timing. Check that the current estimate is still open and record the customer's exact question."
       }
     ],
     "deliverable": "An estimate follow-up tracker with version, approved offer and next action.",
     "photo": "/service-catalog/estimate-follow-up.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an estimate follow-up queue with version and next action. The salesperson can locate the correct estimate and the reason it needs review.",
     "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -68,6 +80,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a request to revise price, scope, or financing, keep the item open. Send the original records and the decision needed to the estimator or sales owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -89,12 +105,16 @@
       {
         "title": "Holiday and weekend coverage",
         "description": "Prepare the completed handoff and any unresolved items together. An after-hours call log, callback schedule and on-call routing guide."
+      },
+      {
+        "title": "Send the morning shift a complete call record",
+        "description": "Start with the after-hours script, dispatch roster, and service area. Log contact, location, callback window, and approved disposition before handing off the call."
       }
     ],
     "deliverable": "An after-hours call log, callback schedule and on-call routing guide.",
     "photo": "/service-catalog/hvac-after-hours-answering-service.jpg",
     "alt": "A quiet moment immediately after the task",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an overnight queue with call references and acknowledgment. The morning team can see which requests were accepted and which still need a response.",
     "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -104,6 +124,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an immediate concern covered by the escalation playbook, keep the item open. Send the original records and the decision needed to the on-call dispatcher, then record the resolution in the handoff."
       }
     ]
   },
@@ -169,12 +193,16 @@
       {
         "title": "Tune-up and maintenance plan booking",
         "description": "Prepare the completed handoff and any unresolved items together. A maintenance agreement calendar, due visits and renewal follow-up log."
+      },
+      {
+        "title": "Track plan dates separately from booked visits",
+        "description": "Start with plan terms, equipment list, and renewal or visit date records. Compare covered service history with the plan schedule before drafting a follow-up."
       }
     ],
     "deliverable": "A maintenance agreement calendar, due visits and renewal follow-up log.",
     "photo": "/service-catalog/maintenance-plan-support.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a plan register with service milestones and review status. The office can see verified coverage and outstanding scheduling questions.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -184,6 +212,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a completed service recorded against a different plan, keep the item open. Send the original records and the decision needed to the maintenance plan owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -205,12 +237,16 @@
       {
         "title": "Quality scorecard and weekly reporting on response times and ticket notes",
         "description": "Prepare the completed handoff and any unresolved items together. An inbound customer queue and issue escalation log aligned to approved scripts."
+      },
+      {
+        "title": "Use one service record across calls",
+        "description": "Start with job records, approved customer responses, and dispatch status. Check the most recent job event before returning a customer's message."
       }
     ],
     "deliverable": "An inbound customer queue and issue escalation log aligned to approved scripts.",
     "photo": "/service-catalog/customer-service.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a customer contact log with work-order links. The next responder can see the most recent verified status and prior commitments.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -220,6 +256,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a concern about a quoted cost or the scope of a visit, keep the item open. Send the original records and the decision needed to the service manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -241,12 +281,16 @@
       {
         "title": "Lead-to-appointment conversion reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A lead contact register with source, approved response and appointment handoff."
+      },
+      {
+        "title": "Convert replies into the right service queue",
+        "description": "Start with the incoming lead record, approved contact rules, and current coverage map. Record service type and area before sending an accepted lead to the right office team."
       }
     ],
     "deliverable": "A lead contact register with source, approved response and appointment handoff.",
     "photo": "/service-catalog/hvac-lead-response-outbound-calling.jpg",
     "alt": "A check before sending something out",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a lead response log with callback and routing state. Every routed request includes contact preferences and a clear reason for the handoff.",
     "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -256,6 +300,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a caller asking about an unsupported location or emergency, keep the item open. Send the original records and the decision needed to the lead intake owner or dispatcher, then record the resolution in the handoff."
       }
     ]
   },
@@ -277,12 +325,16 @@
       {
         "title": "Direct cost coding by HVAC work type",
         "description": "Prepare the completed handoff and any unresolved items together. A supplier statement reconciliation pack with invoice and equipment references."
+      },
+      {
+        "title": "Prepare a complete warranty packet",
+        "description": "Start with equipment serial, installation record, approved warranty form, and supplier details. Validate model, date, and source evidence before marking the claim ready for review."
       }
     ],
     "deliverable": "A supplier statement reconciliation pack with invoice and equipment references.",
     "photo": "/service-catalog/parts-warranty-admin.jpg",
     "alt": "Looking up a reference before making a decision",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an evidence packet and pending warranty requests list. A reviewer can compare the packet to the specific equipment record.",
     "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -292,6 +344,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For inconsistent serial or installation dates, keep the item open. Send the original records and the decision needed to the warranty administrator, then record the resolution in the handoff."
       }
     ]
   },
@@ -313,12 +369,16 @@
       {
         "title": "Financing and card fee cost reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A warranty callback cost register by job, part and review status."
+      },
+      {
+        "title": "Separate warranty work from other callbacks",
+        "description": "Start with original job record, warranty references, and approved cost categories. Match each callback to its originating visit and record costs with the source invoice."
       }
     ],
     "deliverable": "A warranty callback cost register by job, part and review status.",
     "photo": "/service-catalog/hvac-warranty-and-callback-cost-tracking.jpg",
     "alt": "Checking a discrepancy against a second source",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a cost report with unresolved coverage or coding entries. Each callback can be traced to its job and the relevant cost evidence.",
     "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -328,6 +388,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a repeat visit with unclear warranty coverage, keep the item open. Send the original records and the decision needed to the warranty or service manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -349,12 +413,16 @@
       {
         "title": "Who it fits",
         "description": "HVAC companies and owner-operators. Prepare the completed handoff and any unresolved items together. A bookkeeping worklist with invoice sources and a reviewed exceptions summary."
+      },
+      {
+        "title": "Link each expense to a useful source record",
+        "description": "Start with receipt records, vendor invoices, expense categories, and the close calendar. Match invoices to the correct vendor and period and hold coding questions for review."
       }
     ],
     "deliverable": "A bookkeeping worklist with invoice sources and a reviewed exceptions summary.",
     "photo": "/service-catalog/hvac-bookkeeping-support.jpg",
     "alt": "A brief question between two colleagues",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a categorized register and open matching issues. An accountant can trace each line from the ledger back to its supporting evidence.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -364,6 +432,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a charge with no matching receipt or service line, keep the item open. Send the original records and the decision needed to the bookkeeping reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -385,12 +457,16 @@
       {
         "title": "Deferred revenue balance reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A maintenance agreement schedule with earned-period tracking and controller review."
+      },
+      {
+        "title": "Connect agreement billing to covered visits",
+        "description": "Start with the signed agreement, eligible asset list, approved billing terms, and visit records. Compare completed visits with the expected schedule and label billing exceptions separately."
       }
     ],
     "deliverable": "A maintenance agreement schedule with earned-period tracking and controller review.",
     "photo": "/service-catalog/maintenance-agreement-accounting.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an agreement reconciliation with billing and service evidence. The owner can review what was covered and why any invoice does not match.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -400,6 +476,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For agreement records differing from the issued invoice, keep the item open. Send the original records and the decision needed to the accounting owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -421,12 +501,16 @@
       {
         "title": "Peak-call review of note completeness",
         "description": "Prepare the completed handoff and any unresolved items together. A busy-season queue plan with approved scripts, triage and callback ownership."
+      },
+      {
+        "title": "Route high-volume items by service type",
+        "description": "Start with queue coverage, appointment availability, and escalation priorities. Separate scheduling, routine updates, and requests that need immediate dispatch review."
       }
     ],
     "deliverable": "A busy-season queue plan with approved scripts, triage and callback ownership.",
     "photo": "/service-catalog/hvac-seasonal-overflow-support.jpg",
     "alt": "Preparing an item for handoff",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a segmented queue with missed contacts and unresolved priorities. The office can see how overflow support handled each contact and where work transferred.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -436,6 +520,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a queue full of requests requiring constrained appointment capacity, keep the item open. Send the original records and the decision needed to the seasonal dispatch lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -457,12 +545,16 @@
       {
         "title": "Communication and reporting (customer confirmation log, schedule change alerts, weekly status summary)",
         "description": "Prepare the completed handoff and any unresolved items together. An installation readiness tracker with permits, delivery and arrival confirmations."
+      },
+      {
+        "title": "Check crew, materials, and customer timing",
+        "description": "Start with the installation work order, supplier delivery date, and eligible booking windows. Check dependencies before confirming the proposed time with dispatch and the customer."
       }
     ],
     "deliverable": "An installation readiness tracker with permits, delivery and arrival confirmations.",
     "photo": "/service-catalog/hvac-install-scheduling-coordinator-virtual-assistant.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a staged installation schedule with confirmed and pending dates. Each booked window reflects approved resource and material availability.",
     "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -472,6 +564,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For equipment arrival scheduled after the requested installation window, keep the item open. Send the original records and the decision needed to the installation scheduler, then record the resolution in the handoff."
       }
     ]
   },
@@ -493,12 +589,16 @@
       {
         "title": "Follow-Up Tracking and Resolution Notes",
         "description": "Prepare the completed handoff and any unresolved items together. A remote escalation ticket and handoff matrix for service technicians."
+      },
+      {
+        "title": "Bring a clear issue history to escalations",
+        "description": "Start with customer contacts, job notes, routing rules, and the service manager on duty. Record recurring contacts and list pending actions before sending an escalation."
       }
     ],
     "deliverable": "A remote escalation ticket and handoff matrix for service technicians.",
     "photo": "/service-catalog/hvac-remote-service-escalation-support.jpg",
     "alt": "Receiving the first work item of a shift",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an escalation handoff with chronology and accountable reviewer. The authorized owner has the latest status, impact, and customer follow-up requirement.",
     "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -508,6 +608,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a safety concern or a service commitment outside the approved playbook, keep the item open. Send the original records and the decision needed to the on-call service manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -529,12 +633,16 @@
       {
         "title": "Onboarding Checklist and Follow-Up Log",
         "description": "Prepare the completed handoff and any unresolved items together. A new-customer welcome checklist and service account setup record."
+      },
+      {
+        "title": "Verify the customer and service location before setup",
+        "description": "Start with customer intake, address history, contact permissions, and existing records. Search for an existing site and confirm required details before creating an office record."
       }
     ],
     "deliverable": "A new-customer welcome checklist and service account setup record.",
     "photo": "/service-catalog/hvac-customer-onboarding-virtual-assistant.jpg",
     "alt": "An informal walk-through in the working space",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a clean customer setup record and exception list. Dispatch can see the confirmed service location and approved contact channels.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -544,6 +652,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a duplicate address or a payer different from the service contact, keep the item open. Send the original records and the decision needed to the office administrator, then record the resolution in the handoff."
       }
     ]
   },
@@ -565,12 +677,16 @@
       {
         "title": "Weekly reporting",
         "description": "Prepare the completed handoff and any unresolved items together. An office task board and parts tracker with purchasing and dispatch owners."
+      },
+      {
+        "title": "Keep order, customer, and supplier records in sync",
+        "description": "Start with the office worklist, current job IDs, and contact owners. Update routine records in the authorized system and attach evidence to outstanding tasks."
       }
     ],
     "deliverable": "An office task board and parts tracker with purchasing and dispatch owners.",
     "photo": "/service-catalog/hvac-office-administrator.jpg",
     "alt": "A detail of the actual tools in use",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a current office handoff with record links and assigned follow-up. The next shift can find the current version of each task and its next owner.",
     "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -580,6 +696,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a change that affects dispatch and billing simultaneously, keep the item open. Send the original records and the decision needed to the office manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -645,12 +765,16 @@
       {
         "title": "Claim Status and Reimbursement Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A claim pack with serial number, prior service record and evidence status."
+      },
+      {
+        "title": "Trace each warranty claim to a supplier receipt",
+        "description": "Start with the claim form, installation details, parts records, and approved supplier process. Check identifiers and supporting records before tracking the authorized submission status."
       }
     ],
     "deliverable": "A claim pack with serial number, prior service record and evidence status.",
     "photo": "/service-catalog/hvac-remote-warranty-claims-processing-service.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a claims log with dates, supplier references, and open corrections. Each claim has a source packet and an assigned next action.",
     "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -660,6 +784,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a claim rejected for missing or inconsistent evidence, keep the item open. Send the original records and the decision needed to the warranty owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -681,12 +809,16 @@
       {
         "title": "Vendor quote comparison and purchase order follow-up",
         "description": "Prepare the completed handoff and any unresolved items together. A procurement queue with approved quotes, supplier confirmations and delivery dates."
+      },
+      {
+        "title": "Match purchase requests to the job and part record",
+        "description": "Start with approved supplier list, part identifiers, warranties, and job codes. Verify manufacturer and part reference before preparing a purchase request."
       }
     ],
     "deliverable": "A procurement queue with approved quotes, supplier confirmations and delivery dates.",
     "photo": "/service-catalog/hvac-outsourced-parts-procurement-desk.jpg",
     "alt": "One person reviewing a routine correction",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a parts request and backorder queue with job associations. The buyer can confirm the requested part and see who approves any substitution.",
     "start": "Bring the purchase order or warranty reference, model identifier and supplier. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -696,6 +828,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the purchase order or warranty reference, model identifier and supplier. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a supplier proposing a substitute part, keep the item open. Send the original records and the decision needed to the authorized parts buyer or service manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -717,12 +853,16 @@
       {
         "title": "Aging Reporting and Escalation Handoffs",
         "description": "Prepare the completed handoff and any unresolved items together. A billing and follow-up queue with invoices, payments and owner escalations."
+      },
+      {
+        "title": "Confirm invoice status before sending a reminder",
+        "description": "Start with issued invoices, payments, credit records, and approved outreach cadence. Check for a disputed or partially paid line before using the approved reminder."
       }
     ],
     "deliverable": "A billing and follow-up queue with invoices, payments and owner escalations.",
     "photo": "/service-catalog/hvac-remote-billing-and-collections.jpg",
     "alt": "A practical bottleneck being resolved",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an aging and outreach queue with partial payments flagged. Reminders are traceable to current records and open disputes are clearly identified.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -732,6 +872,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a proof of payment that cannot be matched, keep the item open. Send the original records and the decision needed to the receivables owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -753,12 +897,16 @@
       {
         "title": "Approval, review, and turnaround process before reports reach customers",
         "description": "Prepare the completed handoff and any unresolved items together. A service report draft pack indexed by technician, job and supporting evidence."
+      },
+      {
+        "title": "Assemble service reports from the technician record",
+        "description": "Start with completed job notes, photos, equipment IDs, and approved report fields. Verify that each attachment corresponds to the correct visit before assembling the draft."
       }
     ],
     "deliverable": "A service report draft pack indexed by technician, job and supporting evidence.",
     "photo": "/service-catalog/hvac-service-report-generation-virtual-assistant.jpg",
     "alt": "Someone retrieving an item from its normal storage",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a dated service report with unresolved evidence items. The reviewer can tie each reported observation to the correct technician record.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -768,6 +916,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a missing technician signature or serial number, keep the item open. Send the original records and the decision needed to the service quality reviewer, then record the resolution in the handoff."
       }
     ]
   },
@@ -789,12 +941,16 @@
       {
         "title": "Integration account mapping fixes",
         "description": "Prepare the completed handoff and any unresolved items together. A field-to-ledger reconciliation with sync exceptions and linked job IDs."
+      },
+      {
+        "title": "Compare dispatch and accounting records by ID",
+        "description": "Start with work-order exports, invoice IDs, accounting mappings, and approved sync history. Reconcile a sample of records across the two systems and isolate mismatched fields."
       }
     ],
     "deliverable": "A field-to-ledger reconciliation with sync exceptions and linked job IDs.",
     "photo": "/service-catalog/servicetitan-quickbooks-integration.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a cross-system exception report with source IDs. Reviewers can find both source records and the exact difference before authorizing corrections.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -804,6 +960,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a duplicate transaction or inconsistent customer mapping, keep the item open. Send the original records and the decision needed to the authorized accounting or integration owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -825,12 +985,16 @@
       {
         "title": "Reporting and handoff to your office manager (case log cadence, open vs. resolved status)",
         "description": "Prepare the completed handoff and any unresolved items together. A billing dispute timeline showing approved scope, invoice and correspondence."
+      },
+      {
+        "title": "Record the dispute against the correct work order",
+        "description": "Start with the service invoice, approved estimate, job notes, and customer reply. Separate what the customer contests from settled work and compile the evidence for finance."
       }
     ],
     "deliverable": "A billing dispute timeline showing approved scope, invoice and correspondence.",
     "photo": "/service-catalog/outsourced-hvac-billing-dispute-resolution.jpg",
     "alt": "Sorting completed and outstanding work",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a dispute packet with amount, records, and assigned disposition. The reviewer can see which charge is questioned and which sources support it.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -840,6 +1004,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a dispute involving authorization or service quality, keep the item open. Send the original records and the decision needed to the billing or service manager, then record the resolution in the handoff."
       }
     ]
   },
@@ -861,12 +1029,16 @@
       {
         "title": "Qualified Lead Lists and Scoring Reports",
         "description": "Prepare the completed handoff and any unresolved items together. An intake and qualification register with territory and service type flags."
+      },
+      {
+        "title": "Record the intake facts the scheduler can use",
+        "description": "Start with coverage rules, customer contact details, and approved job categories. Verify location, request type, and scheduling preferences against the intake rules."
       }
     ],
     "deliverable": "An intake and qualification register with territory and service type flags.",
     "photo": "/service-catalog/hvac-outsourced-lead-qualification-desk.jpg",
     "alt": "Preparing the next day’s materials",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains an accepted intake record and a follow-up queue for exceptions. Dispatch can see the information gathered and the gaps before booking.",
     "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -876,6 +1048,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a requested service outside the office's published coverage, keep the item open. Send the original records and the decision needed to the scheduling or service lead, then record the resolution in the handoff."
       }
     ]
   },
@@ -897,12 +1073,16 @@
       {
         "title": "Weekly outcome review",
         "description": "Prepare the completed handoff and any unresolved items together. A missed-call log with callback attempts, customer need and next owner."
+      },
+      {
+        "title": "Keep callback attempts linked to the original inquiry",
+        "description": "Start with missed-call reports, caller numbers, and existing customer bookings. Check whether someone has replied before recording a new attempt or scheduling a call."
       }
     ],
     "deliverable": "A missed-call log with callback attempts, customer need and next owner.",
     "photo": "/service-catalog/hvac-missed-call-callbacks.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a callback register with disposition and next attempt. A caller is never marked handled without a recorded reply or approved next action.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -912,6 +1092,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a callback that becomes an urgent dispatch request, keep the item open. Send the original records and the decision needed to the queue owner or dispatcher, then record the resolution in the handoff."
       }
     ]
   },
@@ -933,12 +1117,16 @@
       {
         "title": "Status Updates and Escalation Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. An office IT request tracker with symptom, approved access and escalation notes."
+      },
+      {
+        "title": "Preserve the business impact in each IT request",
+        "description": "Start with the approved vendor roster, application list, and office support tickets. Record the workflow affected, symptom, and actions already taken before assigning the ticket."
       }
     ],
     "deliverable": "An office IT request tracker with symptom, approved access and escalation notes.",
     "photo": "/service-catalog/hvac-remote-office-it-support-coordination.jpg",
     "alt": "A check before sending something out",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a prioritized IT worklist with business context and ticket timestamps. The technical owner knows which office process is blocked and how to reach the reporter.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -948,6 +1136,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an outage affecting scheduling or customer payments, keep the item open. Send the original records and the decision needed to the authorized IT service owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -969,12 +1161,16 @@
       {
         "title": "Content & Listing Upkeep",
         "description": "Update promotion pages, business listings, review-response drafts, and maintenance-plan offers on your approved schedule. Prepare the completed handoff and any unresolved items together. A campaign brief, approved creative list and response handoff record."
+      },
+      {
+        "title": "Keep promotional details aligned with approved offers",
+        "description": "Start with campaign assets, approved wording, landing pages, and delivery windows. Check that each live link and published offer corresponds to the current promotion approval."
       }
     ],
     "deliverable": "A campaign brief, approved creative list and response handoff record.",
     "photo": "/service-photography/hvac-remote-marketing-support.webp",
     "alt": "A contractor marketing workspace with an email campaign on screen and a service van in the bay",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a release checklist and asset revision log. The owner can review the precise published version and affected channels.",
     "start": "Bring the approved contact and service information, territory rules and owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -984,6 +1180,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the approved contact and service information, territory rules and owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a campaign asset promoting an expired date or outdated price, keep the item open. Send the original records and the decision needed to the campaign owner, then record the resolution in the handoff."
       }
     ]
   },
@@ -1005,12 +1205,16 @@
       {
         "title": "Accuracy, Confidentiality and Reporting",
         "description": "Prepare the completed handoff and any unresolved items together. A payroll preparation file linking technician time, adjustments and approvals."
+      },
+      {
+        "title": "Reconcile technician time before the payroll handoff",
+        "description": "Start with the approved time export, employee register, and payroll cutoff. Check regular, overtime, and job-coded hours against their approvals before preparing the payroll file."
       }
     ],
     "deliverable": "A payroll preparation file linking technician time, adjustments and approvals.",
     "photo": "/service-catalog/hvac-remote-payroll-processing.jpg",
     "alt": "A colleague explaining one small detail",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a payroll input batch and dated correction queue. Every staged time value has an approved source or a documented hold.",
     "start": "Bring the dated statement, invoice or payment record and designated finance reviewer. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1020,6 +1224,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the dated statement, invoice or payment record and designated finance reviewer. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a corrected timecard after cutoff, keep the item open. Send the original records and the decision needed to the authorized payroll approver, then record the resolution in the handoff."
       }
     ]
   },
@@ -1085,12 +1293,16 @@
       {
         "title": "Routine call resolution and escalation rules",
         "description": "Prepare the completed handoff and any unresolved items together. An after-hours escalation register with technician acceptance and callback status."
+      },
+      {
+        "title": "Use the approved on-call escalation path",
+        "description": "Start with current on-call routing, emergency script, and coverage boundaries. Collect caller and location details and route immediately according to the authorized instructions."
       }
     ],
     "deliverable": "An after-hours escalation register with technician acceptance and callback status.",
     "photo": "/service-catalog/hvac-emergency-dispatch-answering.jpg",
     "alt": "The person responsible taking a call",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a timestamped urgent-call and acknowledgment record. Required escalations have confirmed receipt and unresolved requests stay visible.",
     "start": "Bring the service address, job identifier and confirmed operating hours. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1100,6 +1312,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unanswered on-call escalation or an out-of-coverage location, keep the item open. Send the original records and the decision needed to the designated dispatcher, then record the resolution in the handoff."
       }
     ]
   },
@@ -1121,12 +1337,16 @@
       {
         "title": "Handoff to your dispatch team and coverage of rescheduling and confirmations",
         "description": "Prepare the completed handoff and any unresolved items together. A maintenance outreach and visit schedule with eligibility and completion status."
+      },
+      {
+        "title": "Schedule maintenance by equipment and route",
+        "description": "Start with equipment records, maintenance plan dates, and technician scheduling rules. Confirm location, visit duration, and preferred recurring schedule before booking."
       }
     ],
     "deliverable": "A maintenance outreach and visit schedule with eligibility and completion status.",
     "photo": "/service-catalog/outsourced-hvac-maintenance-scheduling-service.jpg",
     "alt": "Following up on one missing piece",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a schedule with equipment and account references. The confirmed visit fits the correct plan, property, and required time window.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1136,6 +1356,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For a maintenance item tied to a different equipment record, keep the item open. Send the original records and the decision needed to the maintenance scheduler, then record the resolution in the handoff."
       }
     ]
   },
@@ -1157,12 +1381,16 @@
       {
         "title": "Coverage scaling and staffing model",
         "description": "Prepare the completed handoff and any unresolved items together. A peak-hour overflow coverage plan with call outcomes and unresolved items."
+      },
+      {
+        "title": "Protect turnaround during temporary call surges",
+        "description": "Start with daily arrival patterns, staffing hours, and a current escalation list. Check callbacks against live appointments and transfer urgent contacts according to priority."
       }
     ],
     "deliverable": "A peak-hour overflow coverage plan with call outcomes and unresolved items.",
     "photo": "/service-catalog/hvac-seasonal-overflow-call-coverage.jpg",
     "alt": "A field note or paper worklist being updated",
-    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice.",
+    "owner": "The dispatch lead, licensed technician or finance owner approves decisions in their area. Remote staff log the issue and follow the approved escalation without giving repair advice. The review packet contains a dated overflow coverage report and pending-call handoff. No open request ends the shift without a named receiving desk.",
     "start": "Bring the original request, applicable playbook and assigned service owner. A representative redacted item gives the first review something concrete to check.",
     "questions": [
       {
@@ -1172,6 +1400,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the original request, applicable playbook and assigned service owner. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "When should an open item go back for review?",
+        "answer": "For an unresolved high-priority request at shift change, keep the item open. Send the original records and the decision needed to the shift supervisor, then record the resolution in the handoff."
       }
     ]
   }

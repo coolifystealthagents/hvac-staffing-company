@@ -1,0 +1,16 @@
+{
+  "installation-coordination": {
+    "heading": "Line up install readiness before confirming",
+    "setup": "Start with the signed job record, equipment availability, crew schedule, and site instructions. Reconcile arrival, equipment delivery, and customer access before handing the job to installation.",
+    "review": "The review packet contains an install readiness checklist and assigned blockers. An assigned crew can see confirmed dependencies and remaining issues before departure.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a missing item or dependency that prevents crew readiness, keep the item open. Send the original records and the decision needed to the installation manager, then record the resolution in the handoff."
+  },
+  "service-agreement-administration": {
+    "heading": "Track agreement versions and service commitments",
+    "setup": "Start with signed agreements, property and equipment schedules, and renewal dates. Compare the current version with scheduled work and mark proposed changes separately.",
+    "review": "The review packet contains a current agreement register and scope discrepancy list. Staff can trace coverage and dates to the approved agreement reference.",
+    "question": "When should an open item go back for review?",
+    "answer": "For a scope adjustment not reflected in the agreement, keep the item open. Send the original records and the decision needed to the service agreement owner, then record the resolution in the handoff."
+  }
+}
