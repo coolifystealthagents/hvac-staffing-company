@@ -111,9 +111,13 @@
     "title": "HVAC Installation and Consultation Scheduling",
     "group": "dispatch",
     "existing": false,
-    "example": "The approved unit will arrive a day after the tentative installation. The coordinator records the dependency before reconfirming with the customer.",
+    "example": "The approved unit will arrive a day after the tentative installation. The coordinator records the dependency before reconfirming with the customer. Two callers request the final afternoon opening. Check the job type, location, route constraints, and dispatch priority before booking. Confirm the approved slot with the customer, keep the other request visible, and give dispatch the information needed to place it next.",
     "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Book a slot dispatch can actually use",
+        "description": "Collect the job categories, service area, scheduling rules, technician availability, and dispatch escalation list. Clarify which requests require an on-call lead before promising any appointment."
+      },
       {
         "title": "Booking workflow",
         "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
@@ -140,6 +144,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What information should the dispatcher receive?",
+        "answer": "The reason for the visit, service address, callback details, assigned window, access requirements, and any note requiring priority or technical review."
       }
     ]
   },
@@ -579,9 +587,13 @@
     "title": "HVAC Appointment Confirmation and Customer Updates",
     "group": "dispatch",
     "existing": false,
-    "example": "The planned visit moves because a technician is delayed. The desk confirms the new window and preserves the customer's updated access instructions.",
+    "example": "The planned visit moves because a technician is delayed. The desk confirms the new window and preserves the customer's updated access instructions. A homeowner confirms the repair slot but mentions a gate and a different callback number. Verify which details belong to this job, record the access note with the appointment, and alert dispatch if the new instructions affect arrival or equipment access.",
     "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Confirm the dispatch details that affect arrival",
+        "description": "Use the current appointment record, stated arrival window, contact preference, address, and approved service category. Decide which changes need scheduler or dispatcher review."
+      },
       {
         "title": "Confirmation scripts and timing",
         "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
@@ -608,6 +620,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "What does an appointment confirmation include?",
+        "answer": "The confirmed time window, location, approved contact or access notes, and any unresolved request assigned to the scheduler or dispatcher."
       }
     ]
   },
@@ -1011,9 +1027,13 @@
     "title": "HVAC Appointment Reminder Calls",
     "group": "dispatch",
     "existing": false,
-    "example": "A customer says nobody can admit the technician during the original window. The agent logs the constraint and offers only confirmed options.",
+    "example": "A customer says nobody can admit the technician during the original window. The agent logs the constraint and offers only confirmed options. A customer asks to move a tune-up after hearing the reminder. Record the request against the existing appointment and check the approved alternatives. The scheduler releases or updates the original slot once the customer and replacement window are confirmed.",
     "intro": "This workflow starts with the service address, job identifier and confirmed operating hours. Agree on which exceptions require review and where the evidence should be kept before the team begins.",
     "workflow": [
+      {
+        "title": "Route each reminder response into the right queue",
+        "description": "Gather the upcoming schedule, approved call and voicemail scripts, customer contact preferences, and rescheduling rules. Establish how the coordinator handles an unreachable customer or a request to change the visit."
+      },
       {
         "title": "Reminder call schedule",
         "description": "Confirm the service address, job identifier and confirmed operating hours before starting. Record gaps in the worklist with a named reviewer."
@@ -1040,6 +1060,10 @@
       {
         "question": "Which inputs should we prepare first?",
         "answer": "Prepare the service address, job identifier and confirmed operating hours. Use a redacted example for scoping and name the owner who can confirm exceptions."
+      },
+      {
+        "question": "How are missed calls and changes tracked?",
+        "answer": "Keep one appointment record with outreach time, verified contact, response status, and next owner. The dispatch team can see which bookings still need attention."
       }
     ]
   },
