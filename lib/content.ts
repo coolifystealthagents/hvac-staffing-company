@@ -1,3 +1,5 @@
+import retiredArticlePaths from "./retired-articles.json";
+const retiredArticles = new Set<string>(retiredArticlePaths);
 import { site } from './site';
 import type { BlogPost, ResearchPost } from './types';
 import { november06BlogPosts } from './november06-blog';
@@ -53,7 +55,7 @@ import { october28ResearchBatch } from './october28Research';
 import { october25BlogBatch } from './october25Blog';
 import { october25ResearchBatch } from './october25Research';
 
-export const blogPosts: BlogPost[] = [
+const sourceBlogPosts: BlogPost[] = [
   ...november06BlogPosts,
   ...november05BlogPosts,
   ...november03BlogPosts,
@@ -531,7 +533,8 @@ export const blogPosts: BlogPost[] = [
     }
   }
 ];
-export const researchPosts: ResearchPost[] = [
+export const blogPosts = sourceBlogPosts.filter(post => !retiredArticles.has("/blog/"+post.slug));
+const sourceResearchPosts: ResearchPost[] = [
   ...november06ResearchPosts,
   ...november05ResearchPosts,
   ...november03ResearchPosts,
@@ -984,6 +987,7 @@ export const researchPosts: ResearchPost[] = [
     ]
   }
 ];
+export const researchPosts = sourceResearchPosts.filter(post => !retiredArticles.has("/research/"+post.slug));
 
 export const nav = [
   { href: '/services', label: 'Services' },
