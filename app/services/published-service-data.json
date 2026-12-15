@@ -129,7 +129,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an immediate concern covered by the escalation playbook, keep the item open. Send the original records and the decision needed to the on-call dispatcher, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC offices that need a consistent intake record after their front desk closes. Start with a published on-call schedule and approved rules for which requests need a callback during the shift or can wait for the next opening.",
+      "inputs": [
+        "Approved after-hours response script and service areas",
+        "On-call roster and callback ownership rules"
+      ],
+      "quality": [
+        "Check the account, site, and contact number before routing the call.",
+        "Record only authorized callback commitments and keep unacknowledged handoffs visible."
+      ],
+      "scenario": {
+        "title": "The primary on-call technician does not acknowledge a request",
+        "description": "Use the approved backup contact path and keep the original time and call details on the same record. Tell the service manager which callback remains outstanding at shift change, along with the next documented checkpoint."
+      },
+      "related": [
+        "hvac-emergency-dispatch-answering",
+        "hvac-missed-call-callbacks"
+      ]
+    }
   },
   "hvac-appointment-scheduling-service": {
     "title": "HVAC Installation and Consultation Scheduling",
@@ -173,7 +192,26 @@
         "question": "What information should the dispatcher receive?",
         "answer": "The reason for the visit, service address, callback details, assigned window, access requirements, and any note requiring priority or technical review."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service offices that need booking support across jobs with different crew, equipment, and site requirements. Start with a category whose estimated duration, service territory, and booking rules the dispatch lead can confirm.",
+      "inputs": [
+        "Approved booking rules and crew availability",
+        "Site access notes and equipment dependencies"
+      ],
+      "quality": [
+        "Confirm the site, job type, and internal availability before offering a window.",
+        "Keep proposed slots clearly marked until the customer and scheduler confirm them."
+      ],
+      "scenario": {
+        "title": "A property manager requests a slot outside the usual access hours",
+        "description": "Record the request and check the specific access dependency before changing the board. The dispatch lead can approve an alternate time or confirm access through the established process. Update the customer only after the new window is accepted."
+      },
+      "related": [
+        "dispatch-support",
+        "hvac-appointment-confirmations"
+      ]
+    }
   },
   "maintenance-plan-support": {
     "title": "HVAC Maintenance Plan Coordination",
@@ -305,7 +343,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a caller asking about an unsupported location or emergency, keep the item open. Send the original records and the decision needed to the lead intake owner or dispatcher, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors receiving inquiries from several campaigns or referral channels. Begin with approved follow-up language and criteria for which requests go directly to a booking coordinator or require a sales review.",
+      "inputs": [
+        "Lead source list, approved call script, and contact permissions",
+        "Service and appointment routing rules"
+      ],
+      "quality": [
+        "Check for duplicate inquiries before making a new call.",
+        "Record a requested pause, callback time, or other preference in the intake system."
+      ],
+      "scenario": {
+        "title": "A prospect submits the same request through a form and a referral",
+        "description": "Keep both source references but assign one person to the follow-up. Confirm the prospect's request and approved routing before handing the case to booking. Preserve the original source history for the sales lead to review."
+      },
+      "related": [
+        "hvac-outsourced-lead-qualification-desk",
+        "hvac-missed-call-callbacks"
+      ]
+    }
   },
   "parts-warranty-admin": {
     "title": "Equipment, Parts and Supplier Statement Reconciliation",
@@ -393,7 +450,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a repeat visit with unclear warranty coverage, keep the item open. Send the original records and the decision needed to the warranty or service manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors that want a consistent picture of return visits and related labor or part records. Begin with one service category and agree how pending eligibility, approvals, and adjustments appear in the cost register.",
+      "inputs": [
+        "Job and callback references with approved cost sources",
+        "Warranty review rules and finance owner"
+      ],
+      "quality": [
+        "Tie callback amounts to the return visit and supporting work order.",
+        "Separate recorded costs from proposed credits or eligibility decisions."
+      ],
+      "scenario": {
+        "title": "A second visit uses a part that also appears on the original estimate",
+        "description": "Link the two work orders and verify when the part was issued before attributing its cost. Present the evidence to the manager and warranty reviewer. Retain the original cost and any approved correction in the register."
+      },
+      "related": [
+        "hvac-remote-warranty-claims-processing-service",
+        "outsourced-hvac-billing-dispute-resolution"
+      ]
+    }
   },
   "hvac-bookkeeping-support": {
     "title": "HVAC Bookkeeping Support",
@@ -481,7 +557,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For agreement records differing from the issued invoice, keep the item open. Send the original records and the decision needed to the accounting owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service operators tracking agreement terms, visits, and approved accounting periods. Start with one agreement type and the controller's documented rules for aligning service records with the accounting schedule.",
+      "inputs": [
+        "Agreement register, effective dates, and service visit records",
+        "Approved accounting instructions and controller reviewer"
+      ],
+      "quality": [
+        "Compare the agreement and service period before staging a schedule change.",
+        "Flag early termination or reinstatement for finance review instead of inferring treatment."
+      ],
+      "scenario": {
+        "title": "A renewed agreement overlaps with the previous schedule",
+        "description": "Identify the approved effective dates and link the old and new records. Show the controller which periods overlap and whether any visits have already occurred. Update the accounting schedule only after the controller documents the treatment."
+      },
+      "related": [
+        "outsourced-hvac-maintenance-scheduling-service",
+        "servicetitan-quickbooks-integration"
+      ]
+    }
   },
   "hvac-seasonal-overflow-support": {
     "title": "HVAC Seasonal Overflow Call Support",
@@ -525,7 +620,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a queue full of requests requiring constrained appointment capacity, keep the item open. Send the original records and the decision needed to the seasonal dispatch lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service teams whose peak-season workload extends beyond calls into booking, updates, and exception follow-up. Start with a known seasonal queue and designate someone who can adjust intake priorities when capacity changes.",
+      "inputs": [
+        "Seasonal capacity rules, scripts, and scheduling queue",
+        "Priority and exception ownership by shift"
+      ],
+      "quality": [
+        "Review what is booked versus held when capacity limits change.",
+        "Keep deferred customer commitments visible on the handoff list."
+      ],
+      "scenario": {
+        "title": "Demand exceeds the appointment capacity set for the afternoon",
+        "description": "Apply the approved waitlist or callback process and mark requests needing a manager decision. Send the dispatch lead a summary by service type so the team can decide what capacity is available for additional bookings."
+      },
+      "related": [
+        "hvac-seasonal-overflow-call-coverage",
+        "hvac-appointment-scheduling-service"
+      ]
+    }
   },
   "hvac-install-scheduling-coordinator-virtual-assistant": {
     "title": "Virtual Install Scheduling Coordinator for HVAC Companies",
@@ -569,7 +683,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For equipment arrival scheduled after the requested installation window, keep the item open. Send the original records and the decision needed to the installation scheduler, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For installation teams coordinating customer windows, delivery, crew readiness, and permit status. Start with a job that has a named installation owner and documented prerequisites before the date can be confirmed.",
+      "inputs": [
+        "Install checklist, crew schedule, and delivery contacts",
+        "Known site readiness and permit status sources"
+      ],
+      "quality": [
+        "Verify each readiness item against its current source and approved decision owner.",
+        "Keep provisional dates and confirmed appointments distinct on the scheduling board."
+      ],
+      "scenario": {
+        "title": "An equipment delivery moves to the morning of the installation",
+        "description": "Record the revised delivery estimate and dependencies for crew and site access. Ask the installation owner whether the original date still works. Update the customer confirmation only after the readiness decision is recorded."
+      },
+      "related": [
+        "installation-coordination",
+        "hvac-outsourced-parts-procurement-desk"
+      ]
+    }
   },
   "hvac-remote-service-escalation-support": {
     "title": "Remote HVAC Service Escalation Support",
@@ -613,7 +746,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a safety concern or a service commitment outside the approved playbook, keep the item open. Send the original records and the decision needed to the on-call service manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC offices receiving updates from field staff that need quick administrative routing. Begin with a published field escalation matrix and confirm who makes technical, safety, pricing, and appointment decisions.",
+      "inputs": [
+        "Field issue categories, job references, and service contacts",
+        "Approved access and documented escalation rules"
+      ],
+      "quality": [
+        "Record the field report and owner acknowledgment without supplying a technical diagnosis.",
+        "Keep the customer update obligation separate from the technical review."
+      ],
+      "scenario": {
+        "title": "A technician needs a manager decision before leaving a site",
+        "description": "Capture the work order, technician's reported issue, and the pending decision. Route it to the designated manager or field lead. Record which owner will contact the customer if a different visit or approval is required."
+      },
+      "related": [
+        "dispatch-support",
+        "hvac-service-report-generation-virtual-assistant"
+      ]
+    }
   },
   "hvac-customer-onboarding-virtual-assistant": {
     "title": "HVAC Customer Onboarding Support: Welcome Outreach and System Setup",
@@ -657,7 +809,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a duplicate address or a payer different from the service contact, keep the item open. Send the original records and the decision needed to the office administrator, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors setting up new customer or property records before a first visit. Start with one customer type and define which identifiers, contact details, and service preferences are necessary for the office to accept the account.",
+      "inputs": [
+        "Approved setup checklist and account fields",
+        "Customer contact, site information, and account owner"
+      ],
+      "quality": [
+        "Check the service and billing addresses against the approved intake records.",
+        "Route duplicate accounts and unusual access needs to the responsible manager."
+      ],
+      "scenario": {
+        "title": "A facility group adds a second property under one billing account",
+        "description": "Record the additional service address and property contact separately. Confirm which billing account and agreement apply with the authorized account owner. Give dispatch the verified site record and any access instructions before booking the first visit."
+      },
+      "related": [
+        "hvac-appointment-scheduling-service",
+        "hvac-remote-billing-and-collections"
+      ]
+    }
   },
   "hvac-office-administrator": {
     "title": "HVAC Office Administration and Parts Tracking",
@@ -701,7 +872,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a change that affects dispatch and billing simultaneously, keep the item open. Send the original records and the decision needed to the office manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service offices with recurring work across dispatch, purchasing, and customer follow-up. Start with a few defined queues and identify who can approve parts orders, call changes, or updates to the office's operating rules.",
+      "inputs": [
+        "Approved office workflows, task priorities, and office contacts",
+        "Purchasing and dispatch approval boundaries"
+      ],
+      "quality": [
+        "Give every outstanding office task a next action and assigned owner.",
+        "Verify that parts or schedule changes reflect an approval before updating their status."
+      ],
+      "scenario": {
+        "title": "Two departments give different priorities for the same job",
+        "description": "Collect the competing requests with the approval or deadline behind each. Route the issue to the office manager to decide what moves first. Keep each team informed through the agreed queue without recording an unapproved order."
+      },
+      "related": [
+        "dispatch-support",
+        "hvac-outsourced-parts-procurement-desk"
+      ]
+    }
   },
   "hvac-appointment-confirmations": {
     "title": "HVAC Appointment Confirmation and Customer Updates",
@@ -745,7 +935,26 @@
         "question": "What does an appointment confirmation include?",
         "answer": "The confirmed time window, location, approved contact or access notes, and any unresolved request assigned to the scheduler or dispatcher."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For offices that want a reliable distinction between proposed, confirmed, and changed appointments. Start with one route or service group where the booking owner has agreed the customer contact window and access details to verify.",
+      "inputs": [
+        "Appointment roster and approved confirmation wording",
+        "Customer contact preferences and cancellation rules"
+      ],
+      "quality": [
+        "Match the confirmation to the current date, arrival window, site, and job reference.",
+        "Record unsuccessful attempts without converting them into confirmed appointments."
+      ],
+      "scenario": {
+        "title": "A tenant confirms a visit but the property contact has not approved access",
+        "description": "Document who confirmed and which access decision remains open. Route the request to the designated property contact or scheduler. Keep the dispatch board marked with the unresolved access dependency until it is acknowledged."
+      },
+      "related": [
+        "hvac-appointment-reminder-calls",
+        "hvac-appointment-scheduling-service"
+      ]
+    }
   },
   "hvac-remote-warranty-claims-processing-service": {
     "title": "Remote HVAC Warranty Claims Processing Service",
@@ -789,7 +998,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a claim rejected for missing or inconsistent evidence, keep the item open. Send the original records and the decision needed to the warranty owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service offices assembling administrative claim packets from job records and approved warranty documentation. Begin with one program where the claims owner can confirm accepted evidence and authorize final submission.",
+      "inputs": [
+        "Manufacturer or program checklist and claim access rules",
+        "Work order, serial reference, and supporting records"
+      ],
+      "quality": [
+        "Match the equipment identifier and service date to the evidence before staging a claim.",
+        "Escalate incomplete or conflicting facts instead of deciding claim eligibility."
+      ],
+      "scenario": {
+        "title": "The serial number on the installation record differs from a later service photo",
+        "description": "Preserve both records and ask the designated warranty reviewer to confirm the correct equipment identifier. Keep the submission pending and document what evidence is needed. The reviewer receives a concise comparison in the draft packet."
+      },
+      "related": [
+        "hvac-warranty-and-callback-cost-tracking",
+        "hvac-service-report-generation-virtual-assistant"
+      ]
+    }
   },
   "hvac-outsourced-parts-procurement-desk": {
     "title": "Outsourced HVAC Parts Procurement and Expediting Desk",
@@ -833,7 +1061,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a supplier proposing a substitute part, keep the item open. Send the original records and the decision needed to the authorized parts buyer or service manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service businesses tracking approved part requests and supplier commitments. Begin with a purchasing flow where the parts owner can confirm product identifiers, approve substitutions, and accept supplier or delivery changes.",
+      "inputs": [
+        "Approved part request and work order references",
+        "Supplier list, purchasing limits, and approval contacts"
+      ],
+      "quality": [
+        "Tie each quote and confirmation to the authorized request and job.",
+        "Log any proposed substitution for technical and purchasing review before changing the order record."
+      ],
+      "scenario": {
+        "title": "A supplier has only a substitute available before the scheduled visit",
+        "description": "Record the supplier's quote, available date, and the original requested part. Send the proposed change to the designated technical and purchasing owners. Keep dispatch informed of the tentative delivery date until the final order is confirmed."
+      },
+      "related": [
+        "hvac-office-administrator",
+        "hvac-install-scheduling-coordinator-virtual-assistant"
+      ]
+    }
   },
   "hvac-remote-billing-and-collections": {
     "title": "Remote HVAC Billing and Collections Support",
@@ -877,7 +1124,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a proof of payment that cannot be matched, keep the item open. Send the original records and the decision needed to the receivables owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service offices that need an organized invoice and follow-up queue with clear approval boundaries. Start with one batch that identifies the invoice, service completion record, accepted contact rules, and reviewer for disputed or overdue balances.",
+      "inputs": [
+        "Approved invoice register, payment records, and contact templates",
+        "Finance owner and escalation rules for exceptions"
+      ],
+      "quality": [
+        "Check customer, job, balance, and payment status before preparing a follow-up.",
+        "Record disputed charges and avoid using routine reminders while the owner reviews an exception."
+      ],
+      "scenario": {
+        "title": "A payment arrives with an invoice reference that does not match the amount",
+        "description": "Record the received reference and compare it to the approved payment and invoice records. Ask the finance reviewer to validate allocation. Keep the follow-up state current without posting an unapproved change or requesting a duplicate payment."
+      },
+      "related": [
+        "outsourced-hvac-billing-dispute-resolution",
+        "servicetitan-quickbooks-integration"
+      ]
+    }
   },
   "hvac-service-report-generation-virtual-assistant": {
     "title": "HVAC Service Report Preparation Support for Contractors",
@@ -921,7 +1187,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a missing technician signature or serial number, keep the item open. Send the original records and the decision needed to the service quality reviewer, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors compiling reviewable office reports from technician notes, job records, and approved supporting material. Start with a recurring report type where the field supervisor can define the required evidence and release authority.",
+      "inputs": [
+        "Job template, technician notes, and accepted evidence sources",
+        "Approved distribution rules and field reviewer"
+      ],
+      "quality": [
+        "Check job ID, site, visit date, and supporting references before staging the report.",
+        "Flag missing technical or approval details for the designated field reviewer."
+      ],
+      "scenario": {
+        "title": "The technician's note and the work order record different visit dates",
+        "description": "Keep both sources linked and ask the field supervisor for the accepted visit date. Draft the rest of the report using verified facts. Update the date only after review and preserve the previous reference for traceability."
+      },
+      "related": [
+        "hvac-remote-service-escalation-support",
+        "hvac-remote-warranty-claims-processing-service"
+      ]
+    }
   },
   "servicetitan-quickbooks-integration": {
     "title": "Field Software to QuickBooks Reconciliation",
@@ -965,7 +1250,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a duplicate transaction or inconsistent customer mapping, keep the item open. Send the original records and the decision needed to the authorized accounting or integration owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC offices reconciling job and accounting records across ServiceTitan and QuickBooks. Start with a date range and an approved set of record types so the controller can review differences before any correction is posted.",
+      "inputs": [
+        "Approved system exports and field mapping",
+        "Sync schedule, job identifiers, and finance reviewer"
+      ],
+      "quality": [
+        "Confirm both exports use the same date window and identify the associated job or accounting record.",
+        "Document mismatches separately from approved adjustments."
+      ],
+      "scenario": {
+        "title": "ServiceTitan shows a completed invoice that is absent in the accounting export",
+        "description": "Check the export times and invoice references before identifying it as a sync exception. Prepare a comparison for the finance owner and document the approved next action. Keep the item on the register until the corresponding accounting record can be verified."
+      },
+      "related": [
+        "hvac-remote-billing-and-collections",
+        "maintenance-agreement-accounting"
+      ]
+    }
   },
   "outsourced-hvac-billing-dispute-resolution": {
     "title": "Outsourced HVAC Billing Dispute & Customer Service Support",
@@ -1009,7 +1313,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a dispute involving authorization or service quality, keep the item open. Send the original records and the decision needed to the billing or service manager, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC teams assembling a complete record of disputed invoices without changing prices or issuing credits on their own. Begin with one dispute category with known job, estimate, and invoice records and an owner authorized to resolve it.",
+      "inputs": [
+        "Approved estimate, work order, invoice, and customer correspondence",
+        "Dispute owner and response boundaries"
+      ],
+      "quality": [
+        "Trace each disputed amount to the most current approved document.",
+        "Separate the customer's reported concern from the finance owner's eventual disposition."
+      ],
+      "scenario": {
+        "title": "A customer disputes a charge after approving a revised estimate",
+        "description": "Locate both versions and identify which approval time applies to the disputed line. Prepare the timeline with the supporting service record for the authorized reviewer. Wait for the approved disposition before drafting a final response or balance change."
+      },
+      "related": [
+        "hvac-remote-billing-and-collections",
+        "hvac-warranty-and-callback-cost-tracking"
+      ]
+    }
   },
   "hvac-outsourced-lead-qualification-desk": {
     "title": "Outsourced HVAC Lead Qualification Desk",
@@ -1053,7 +1376,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a requested service outside the office's published coverage, keep the item open. Send the original records and the decision needed to the scheduling or service lead, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service businesses with written rules about territory, service type, and where leads should go. Start with frequent request categories so the office can review which questions are necessary for a reliable handoff.",
+      "inputs": [
+        "Approved service areas and request categories",
+        "Lead source and quote or booking escalation contacts"
+      ],
+      "quality": [
+        "Record the customer's stated need and property location without promising scope or pricing.",
+        "Separate incomplete intake from the decision to accept or decline a request."
+      ],
+      "scenario": {
+        "title": "A lead is near a territory boundary and asks about a specialty service",
+        "description": "Record the address and stated request, then ask the designated service owner to confirm availability and scope. Flag both questions in the intake record. Hand the lead onward only when the owner confirms the correct queue."
+      },
+      "related": [
+        "hvac-lead-response-outbound-calling",
+        "hvac-appointment-scheduling-service"
+      ]
+    }
   },
   "hvac-missed-call-callbacks": {
     "title": "HVAC Missed-Call Recovery and Callback Service",
@@ -1097,7 +1439,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a callback that becomes an urgent dispatch request, keep the item open. Send the original records and the decision needed to the queue owner or dispatcher, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors that need a traceable way to recover missed calls during dispatch peaks. Begin with one phone queue and the approved cadence, callback ownership, and process for linking repeat contact attempts.",
+      "inputs": [
+        "Missed-call queue and callback script",
+        "Service routing and follow-up preferences"
+      ],
+      "quality": [
+        "Link repeat calls from the same case where the account and contact are verified.",
+        "Record each attempt and any next commitment before handing off the callback."
+      ],
+      "scenario": {
+        "title": "Three missed calls appear for one request while a dispatcher is already responding",
+        "description": "Check the verified caller reference and existing work order before returning another call. Consolidate the history and assign one owner for the next update. Keep any unanswered question with the original request."
+      },
+      "related": [
+        "hvac-after-hours-answering-service",
+        "hvac-lead-response-outbound-calling"
+      ]
+    }
   },
   "hvac-remote-office-it-support-coordination": {
     "title": "Remote HVAC Office Request Tracking and Support Coordination",
@@ -1141,7 +1502,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an outage affecting scheduling or customer payments, keep the item open. Send the original records and the decision needed to the authorized IT service owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC offices that need a help request queue for approved office systems and vendors. Start with common operating issues where the office can document what failed and who handles permission, security, or technical decisions.",
+      "inputs": [
+        "Approved systems list and support contacts",
+        "Access boundaries, request categories, and escalation procedure"
+      ],
+      "quality": [
+        "Record the affected system, impact, and authorized owner while keeping credentials out of request notes.",
+        "Check that an approved support owner accepted the ticket before marking it routed."
+      ],
+      "scenario": {
+        "title": "A dispatcher cannot see the next day's appointments after an account change",
+        "description": "Capture the reported symptom, user role, and scheduling impact in the approved ticket. Route the request to the authorized system owner without changing permissions. Track the workaround or resolution only when the owner documents it."
+      },
+      "related": [
+        "hvac-office-administrator",
+        "dispatch-support"
+      ]
+    }
   },
   "hvac-remote-marketing-support": {
     "title": "Remote Marketing Campaign Support for HVAC Contractors",
@@ -1185,7 +1565,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a campaign asset promoting an expired date or outdated price, keep the item open. Send the original records and the decision needed to the campaign owner, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For contractors publishing promotions, campaigns, or seasonal service notices with a named brand or sales owner. Start with one campaign where the offer details, channels, territory, and lead destinations are documented.",
+      "inputs": [
+        "Approved campaign brief and assets",
+        "Offer dates, destination links, and authorization roles"
+      ],
+      "quality": [
+        "Compare each scheduled asset and destination with the approved campaign copy.",
+        "Confirm the campaign lead queue has a named owner before publishing directions."
+      ],
+      "scenario": {
+        "title": "An offer expires earlier than the scheduled posts indicate",
+        "description": "Flag the remaining drafts and reference the approved expiration date. Ask the marketing owner to confirm which posts should be revised or held. Update the campaign record and lead handoff instructions after approval."
+      },
+      "related": [
+        "hvac-lead-response-outbound-calling",
+        "hvac-outsourced-lead-qualification-desk"
+      ]
+    }
   },
   "hvac-remote-payroll-processing": {
     "title": "HVAC Payroll Preparation Support",
@@ -1229,7 +1628,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a corrected timecard after cutoff, keep the item open. Send the original records and the decision needed to the authorized payroll approver, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For offices preparing payroll inputs from technician time records and approved adjustments. Begin with a single pay period and a reviewer who can resolve missing approval or conflicting job time without altering the original source.",
+      "inputs": [
+        "Approved time records, pay period dates, and exception rules",
+        "Named payroll reviewer and authorized source locations"
+      ],
+      "quality": [
+        "Check job identifiers, technician records, and approved time before preparing inputs.",
+        "Keep pending corrections separate until the payroll owner confirms their treatment."
+      ],
+      "scenario": {
+        "title": "Two work orders show overlapping time for one technician",
+        "description": "Preserve both source entries and highlight the overlap in the payroll preparation file. Ask the reviewer to verify the approved time with the responsible supervisor. Record the final decision and underlying source before handing off the corrected input."
+      },
+      "related": [
+        "hvac-service-report-generation-virtual-assistant",
+        "servicetitan-quickbooks-integration"
+      ]
+    }
   },
   "hvac-appointment-reminder-calls": {
     "title": "HVAC Appointment Reminder Calls",
@@ -1273,7 +1691,26 @@
         "question": "How are missed calls and changes tracked?",
         "answer": "Keep one appointment record with outreach time, verified contact, response status, and next owner. The dispatch team can see which bookings still need attention."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC teams that want approved appointment reminders and a timely path for rescheduling requests. Start where the office knows the current booking window and the customer's permitted contact method.",
+      "inputs": [
+        "Current booking schedule and reminder timing rules",
+        "Approved contact methods and rescheduling ownership"
+      ],
+      "quality": [
+        "Confirm the site and booked window before making or staging a reminder.",
+        "Flag changed customer availability without promising another slot."
+      ],
+      "scenario": {
+        "title": "A reminder call reveals the appointment site will be inaccessible",
+        "description": "Record the customer's availability and the affected work order. Ask scheduling to check access and available alternatives under the office's policy. Leave the reminder record open until the customer receives the approved update."
+      },
+      "related": [
+        "hvac-appointment-confirmations",
+        "hvac-appointment-scheduling-service"
+      ]
+    }
   },
   "hvac-emergency-dispatch-answering": {
     "title": "Direct Dispatch to On-Call HVAC Technicians",
@@ -1317,7 +1754,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unanswered on-call escalation or an out-of-coverage location, keep the item open. Send the original records and the decision needed to the designated dispatcher, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC offices that already have an approved urgent-call escalation process and named on-call authority. Begin with the service manager's own categories, fallback path, and callback rules before staff handle calls during an urgent shift.",
+      "inputs": [
+        "Current urgent-call protocol and on-call roster",
+        "Approved escalation messages and callback rules"
+      ],
+      "quality": [
+        "Record the caller's report and the time the designated responder accepts it.",
+        "Use the business's approved routing instructions and avoid adding technical or safety guidance."
+      ],
+      "scenario": {
+        "title": "An urgent request arrives while the on-call technician is on another job",
+        "description": "Capture the contact and location details and route the request using the approved backup process. Record the acknowledgment and the next update owner. Leave the outstanding issue visible to the incoming shift until the responsible person accepts it."
+      },
+      "related": [
+        "hvac-after-hours-answering-service",
+        "hvac-remote-service-escalation-support"
+      ]
+    }
   },
   "outsourced-hvac-maintenance-scheduling-service": {
     "title": "Outsourced HVAC Maintenance Scheduling and Tune-Up Outreach",
@@ -1361,7 +1817,26 @@
         "question": "When should an open item go back for review?",
         "answer": "For a maintenance item tied to a different equipment record, keep the item open. Send the original records and the decision needed to the maintenance scheduler, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For service teams scheduling recurring maintenance visits under an established priority and agreement process. Start with one visit cycle and identify the eligible equipment, covered sites, and customers who still need an outreach attempt.",
+      "inputs": [
+        "Authorized maintenance roster and eligible visit windows",
+        "Agreement confirmation and scheduling contacts"
+      ],
+      "quality": [
+        "Check agreement status and equipment location before adding a visit.",
+        "Distinguish completed visits, reschedules, and accounts awaiting eligibility review."
+      ],
+      "scenario": {
+        "title": "A site appears twice in the next service cycle under different account references",
+        "description": "Compare the equipment and agreement records with the office owner before scheduling. Preserve both reference IDs and ask the agreement owner to confirm eligibility. Add only the approved visit and record how the duplicate was resolved."
+      },
+      "related": [
+        "maintenance-agreement-accounting",
+        "hvac-appointment-confirmations"
+      ]
+    }
   },
   "hvac-seasonal-overflow-call-coverage": {
     "title": "Seasonal Peak Call Center Coverage for HVAC",
@@ -1405,6 +1880,25 @@
         "question": "When should an open item go back for review?",
         "answer": "For an unresolved high-priority request at shift change, keep the item open. Send the original records and the decision needed to the shift supervisor, then record the resolution in the handoff."
       }
-    ]
+    ],
+    "guide": {
+      "audience": "For HVAC desks that need short periods of additional answered call capacity while their own team handles scheduled work. Start with defined peak hours, approved greetings, and a clear rule for which calls transfer or enter a callback queue.",
+      "inputs": [
+        "Peak-hour coverage schedule and approved call scripts",
+        "Transfer and callback rules with shift lead contacts"
+      ],
+      "quality": [
+        "Track answered, transferred, and deferred calls distinctly.",
+        "Check that the next shift accepts ownership of callbacks before the overflow period ends."
+      ],
+      "scenario": {
+        "title": "A call spike arrives shortly before overflow coverage ends",
+        "description": "Finish intake for calls already connected and list the unresolved requests with preferred callback times. Ask the incoming office lead to acknowledge the queue and note which calls still need a booking or service decision."
+      },
+      "related": [
+        "hvac-seasonal-overflow-support",
+        "hvac-after-hours-answering-service"
+      ]
+    }
   }
 }

@@ -83,3 +83,41 @@
 }
 
 .role-guide #example .rg-panel p { margin-top: 12px; }
+
+.hvac-service-guide .rg-copy h1 {
+  font-size: clamp(2.1rem, 4.3vw, 4.6rem);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.hvac-service-guide .rg-steps {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hvac-service-guide .rg-steps h3 {
+  margin-block: 0 .55rem;
+}
+
+.hvac-service-guide .rg-steps p,
+.hvac-service-guide .rg-end p {
+  margin: 0;
+}
+
+.hvac-service-guide .hvac-guide-faq .rg-head {
+  text-align: center;
+}
+
+.hvac-service-guide .hvac-guide-faq .rg-questions {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.hvac-service-guide .rg-end .rg-action {
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .hvac-service-guide .rg-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
