@@ -109,3 +109,8 @@ header .brand>span{min-width:0}header nav{margin-left:auto}
 .footer-domain{font-weight:800}
 @media(max-width:900px){.footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem clamp(2rem,4vw,3rem)}.footer-brand{grid-column:1/-1}.footer-parent{grid-template-columns:minmax(180px,.65fr) minmax(0,1.8fr);gap:2rem}}
 @media(max-width:600px){.site-footer{padding:2.75rem 5vw 0}.footer-main{grid-template-columns:1fr;gap:1.5rem}.footer-brand{grid-column:auto}.footer-parent{grid-template-columns:1fr;gap:1rem;margin-top:1.5rem;padding:1.25rem 0}.footer-bottom{align-items:flex-start;gap:.5rem;flex-direction:column}.footer-bottom-links{width:100%;justify-content:space-between;gap:.25rem .75rem}.footer-legal{gap:.75rem}}
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="hvacstaffingcompany.com/about"],[href$="hvacstaffingcompany.com/about"],[href$="hvacstaffingcompany.com/about/"])) body main .content-wrap > .prose:only-child{margin-inline:auto!important}
+}
+
